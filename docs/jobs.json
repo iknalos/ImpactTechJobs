@@ -1,19 +1,19 @@
 {
- "new_today": 12,
- "updated": "2026-12-21T17:17:55+00:00",
- "count": 737,
+ "new_today": 49,
+ "updated": "2026-12-22T15:23:29+00:00",
+ "count": 762,
  "errors": [
   {
    "org": "AARP",
-   "error": "HTTPSConnectionPool(host='careers.aarp.org', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.aarp.org', port=443) at 0x7fbb8e550a10>, 'Connection to careers.aarp.org timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='careers.aarp.org', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.aarp.org', port=443) at 0x7fbf8d8dc320>, 'Connection to careers.aarp.org timed out. (connect timeout=30)'))"
   },
   {
    "org": "InnovAge (PACE)",
-   "error": "HTTPSConnectionPool(host='careers.innovage.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.innovage.com', port=443) at 0x7fbb8e550830>, 'Connection to careers.innovage.com timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='careers.innovage.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.innovage.com', port=443) at 0x7fbf8c70c980>, 'Connection to careers.innovage.com timed out. (connect timeout=30)'))"
   },
   {
    "org": "VNS Health",
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "error": "403 Client Error: Forbidden for url: https://jobs.vnshealth.org/api/jobs?page=1"
   },
   {
    "org": "WellSky",
@@ -37,15 +37,23 @@
   },
   {
    "org": "HESSCO Elder Services",
-   "error": "marker 'CURRENT OPENINGS' not found: page redesigned?"
+   "error": "HTTPSConnectionPool(host='hessco.org', port=443): Max retries exceeded with url: /employment-opportunities/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='hessco.org', port=443) at 0x7fbf8c70d370>, 'Connection to hessco.org timed out. (connect timeout=30)'))"
   },
   {
    "org": "Highland Valley Elder Services",
-   "error": "marker 'id=\"job-list\"' not found: page redesigned?"
+   "error": "HTTPSConnectionPool(host='highlandvalley.org', port=443): Max retries exceeded with url: /about-us/employment-opportunities/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='highlandvalley.org', port=443) at 0x7fbf8d8a4a10>, 'Connection to highlandvalley.org timed out. (connect timeout=30)'))"
   },
   {
    "org": "Ethos",
    "error": "marker 'FEATURED POSITIONS' not found: page redesigned?"
+  },
+  {
+   "org": "Access Care Partners",
+   "error": "dejobs answered 202 with text/html; charset=UTF-8, not JSON (blocked from this network?)"
+  },
+  {
+   "org": "Elder Services of Berkshire County",
+   "error": "dejobs answered 202 with text/html; charset=UTF-8, not JSON (blocked from this network?)"
   },
   {
    "org": "Hebrew SeniorLife",
@@ -65,27 +73,7 @@
   },
   {
    "org": "Brightview Senior Living",
-   "error": "HTTPSConnectionPool(host='careers.brightviewseniorliving.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.brightviewseniorliving.com', port=443) at 0x7fbb8c3b0ef0>, 'Connection to careers.brightviewseniorliving.com timed out. (connect timeout=30)'))"
-  },
-  {
-   "org": "City of Boston",
-   "error": "HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /SearchEngine/JobsFeed?agency=boston (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fbb8c413260>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))"
-  },
-  {
-   "org": "Atlanta Regional Commission",
-   "error": "HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /SearchEngine/JobsFeed?agency=atlantaregional (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fbb8c410bf0>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))"
-  },
-  {
-   "org": "LA County",
-   "error": "HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /SearchEngine/JobsFeed?agency=lacounty (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fbb8c413bc0>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))"
-  },
-  {
-   "org": "Council on Aging of Southwestern Ohio (AAA)",
-   "error": "403 Client Error: Forbidden for url: https://secure7.saashr.com/ta/rest/ui/recruitment/companies/%7C6206323/job-requisitions?offset=0&size=100&sort=desc&ein_id=&lang=en-US"
-  },
-  {
-   "org": "Detroit Area Agency on Aging",
-   "error": "403 Client Error: Forbidden for url: https://secure.entertimeonline.com/ta/rest/ui/recruitment/companies/%7CDETARE/job-requisitions?offset=0&size=100&sort=desc&ein_id=&lang=en-US"
+   "error": "HTTPSConnectionPool(host='careers.brightviewseniorliving.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.brightviewseniorliving.com', port=443) at 0x7fbf8c70d8e0>, 'Connection to careers.brightviewseniorliving.com timed out. (connect timeout=30)'))"
   },
   {
    "org": "Help at Home",
@@ -112,10 +100,6 @@
    "error": "429 Client Error: Too Many Requests for url: https://alsacstjude.wd1.myworkdayjobs.com/wday/cxs/alsacstjude/careersalsacstjude/jobs"
   },
   {
-   "org": "Year Up United",
-   "error": "429 Client Error: Too Many Requests for url: https://yearup.wd503.myworkdayjobs.com/wday/cxs/yearup/YearUp/jobs"
-  },
-  {
    "org": "ICF",
    "error": "429 Client Error: Too Many Requests for url: https://icf.wd5.myworkdayjobs.com/wday/cxs/icf/ICFExternal_Career_Site/jobs"
   },
@@ -137,7 +121,7 @@
   },
   {
    "org": "Tufts University",
-   "error": "HTTPSConnectionPool(host='jobs.tufts.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.tufts.edu', port=443) at 0x7fbb8c414b30>, 'Connection to jobs.tufts.edu timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='jobs.tufts.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.tufts.edu', port=443) at 0x7fbf8c768200>, 'Connection to jobs.tufts.edu timed out. (connect timeout=30)'))"
   },
   {
    "org": "Whitehead Institute",
@@ -156,12 +140,8 @@
    "error": "429 Client Error: Too Many Requests for url: https://yale.wd1.myworkdayjobs.com/wday/cxs/yale/external_career_site/jobs"
   },
   {
-   "org": "The Jackson Laboratory",
-   "error": "429 Client Error: Too Many Requests for url: https://thejacksonlaboratory.wd503.myworkdayjobs.com/wday/cxs/thejacksonlaboratory/External_JAX/jobs"
-  },
-  {
    "org": "UMass Chan Medical School",
-   "error": "HTTPSConnectionPool(host='talent.umassmed.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='talent.umassmed.edu', port=443) at 0x7fbb8c3b26c0>, 'Connection to talent.umassmed.edu timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='talent.umassmed.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='talent.umassmed.edu', port=443) at 0x7fbf8c68fd10>, 'Connection to talent.umassmed.edu timed out. (connect timeout=30)'))"
   },
   {
    "org": "Mass General Brigham",
@@ -215,8 +195,8 @@
  "health": {
   "Honor / Home Instead": {
    "n": 5,
-   "total": 12,
-   "last_hit": "2026-12-21",
+   "total": 13,
+   "last_hit": "2026-12-22",
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
@@ -230,13 +210,13 @@
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 31,
+   "zero_days": 32,
    "alert": false
   },
   "AlayaCare": {
-   "n": 13,
-   "total": 24,
-   "last_hit": "2026-12-21",
+   "n": 12,
+   "total": 23,
+   "last_hit": "2026-12-22",
    "max_total": 28,
    "fail_days": 0,
    "empty_days": 0,
@@ -245,8 +225,8 @@
   },
   "PointClickCare": {
    "n": 40,
-   "total": 71,
-   "last_hit": "2026-12-21",
+   "total": 72,
+   "last_hit": "2026-12-22",
    "max_total": 87,
    "fail_days": 0,
    "empty_days": 0,
@@ -256,7 +236,7 @@
   "HHAeXchange": {
    "n": 11,
    "total": 29,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 31,
    "fail_days": 0,
    "empty_days": 0,
@@ -266,7 +246,7 @@
   "August Health": {
    "n": 2,
    "total": 4,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 6,
    "fail_days": 0,
    "empty_days": 0,
@@ -278,7 +258,7 @@
    "total": null,
    "last_hit": "2026-11-30",
    "max_total": 72,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 16,
    "alert": true
@@ -288,7 +268,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 150,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -298,7 +278,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 150,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -308,7 +288,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 42,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -318,7 +298,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 78,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -328,7 +308,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 250,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -338,7 +318,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 39,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -350,7 +330,7 @@
    "max_total": 29,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 40,
+   "zero_days": 41,
    "alert": false
   },
   "NCOA (National Council on Aging)": {
@@ -360,13 +340,13 @@
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "SCES (Somerville-Cambridge Elder Services)": {
    "n": 1,
-   "total": 6,
-   "last_hit": "2026-12-21",
+   "total": 5,
+   "last_hit": "2026-12-22",
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
@@ -380,7 +360,7 @@
    "max_total": 3,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Central Boston Elder Services": {
@@ -390,7 +370,7 @@
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Elder Services of Cape Cod & the Islands": {
@@ -400,7 +380,7 @@
    "max_total": 4,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "LifePath": {
@@ -410,7 +390,7 @@
    "max_total": 14,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Bristol Aging & Wellness": {
@@ -420,7 +400,7 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "AgeSpan": {
@@ -430,13 +410,13 @@
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 31,
+   "zero_days": 32,
    "alert": false
   },
   "Boston Senior Home Care": {
    "n": 1,
    "total": 9,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 10,
    "fail_days": 0,
    "empty_days": 0,
@@ -450,17 +430,17 @@
    "max_total": 14,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Mystic Valley Aging Services": {
    "n": 0,
-   "total": 3,
+   "total": 2,
    "last_hit": null,
    "max_total": 3,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Old Colony Elder Services": {
@@ -470,7 +450,7 @@
    "max_total": 32,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 56,
+   "zero_days": 57,
    "alert": false
   },
   "Greater Lynn Senior Services": {
@@ -478,7 +458,7 @@
    "total": null,
    "last_hit": null,
    "max_total": 13,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 53,
    "alert": true
@@ -486,7 +466,7 @@
   "Springwell": {
    "n": 1,
    "total": 8,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
@@ -500,17 +480,17 @@
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Tri-Valley Inc.": {
    "n": 0,
-   "total": 6,
+   "total": 5,
    "last_hit": "2026-12-17",
    "max_total": 13,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 4,
+   "zero_days": 5,
    "alert": false
   },
   "Coastline Elderly Services": {
@@ -520,7 +500,7 @@
    "max_total": 2,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 10,
+   "zero_days": 11,
    "alert": false
   },
   "HESSCO Elder Services": {
@@ -528,7 +508,7 @@
    "total": null,
    "last_hit": null,
    "max_total": 10,
-   "fail_days": 1,
+   "fail_days": 2,
    "empty_days": 0,
    "zero_days": 48,
    "alert": false
@@ -538,7 +518,7 @@
    "total": null,
    "last_hit": "2026-11-13",
    "max_total": 1,
-   "fail_days": 1,
+   "fail_days": 2,
    "empty_days": 0,
    "zero_days": 29,
    "alert": false
@@ -550,7 +530,7 @@
    "max_total": 5,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Elder Services of Worcester Area": {
@@ -560,7 +540,7 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Ethos": {
@@ -568,27 +548,27 @@
    "total": null,
    "last_hit": null,
    "max_total": 1,
-   "fail_days": 31,
+   "fail_days": 32,
    "empty_days": 0,
    "zero_days": 26,
    "alert": true
   },
   "Access Care Partners": {
-   "n": 0,
-   "total": 0,
+   "n": null,
+   "total": null,
    "last_hit": null,
    "max_total": 4,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 7,
    "zero_days": 9,
    "alert": false
   },
   "Elder Services of Berkshire County": {
-   "n": 0,
-   "total": 7,
+   "n": null,
+   "total": null,
    "last_hit": null,
    "max_total": 7,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 0,
    "zero_days": 9,
    "alert": false
@@ -598,7 +578,7 @@
    "total": null,
    "last_hit": "2026-12-16",
    "max_total": 147,
-   "fail_days": 5,
+   "fail_days": 6,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -610,7 +590,7 @@
    "max_total": 12,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 19,
+   "zero_days": 20,
    "alert": false
   },
   "Rogerson Communities": {
@@ -620,17 +600,17 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Upham's Elder Service Plan (PACE)": {
    "n": 0,
-   "total": 21,
+   "total": 19,
    "last_hit": null,
    "max_total": 25,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Sherrill House": {
@@ -640,7 +620,7 @@
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Harbor Health (Elder Service Plan)": {
@@ -650,7 +630,7 @@
    "max_total": 50,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Fallon Health (Summit ElderCare PACE)": {
@@ -658,7 +638,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 52,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -668,7 +648,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 35,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -678,7 +658,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 140,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -686,7 +666,7 @@
   "Volunteers of America Massachusetts": {
    "n": 1,
    "total": 24,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 26,
    "fail_days": 0,
    "empty_days": 0,
@@ -698,7 +678,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 150,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -706,7 +686,7 @@
   "Erickson Senior Living": {
    "n": 1,
    "total": 238,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 252,
    "fail_days": 0,
    "empty_days": 0,
@@ -714,9 +694,9 @@
    "alert": false
   },
   "Commonwealth of Massachusetts (MassCareers)": {
-   "n": 84,
-   "total": 742,
-   "last_hit": "2026-12-21",
+   "n": 83,
+   "total": 751,
+   "last_hit": "2026-12-22",
    "max_total": 833,
    "fail_days": 0,
    "empty_days": 0,
@@ -724,11 +704,11 @@
    "alert": false
   },
   "City of Boston": {
-   "n": null,
-   "total": null,
-   "last_hit": "2026-12-20",
+   "n": 9,
+   "total": 72,
+   "last_hit": "2026-12-22",
    "max_total": 95,
-   "fail_days": 1,
+   "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
    "alert": false
@@ -736,7 +716,7 @@
   "NYC Department for the Aging": {
    "n": 6,
    "total": 19,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 22,
    "fail_days": 0,
    "empty_days": 0,
@@ -744,29 +724,29 @@
    "alert": false
   },
   "Atlanta Regional Commission": {
-   "n": null,
-   "total": null,
-   "last_hit": "2026-12-20",
+   "n": 1,
+   "total": 6,
+   "last_hit": "2026-12-22",
    "max_total": 7,
-   "fail_days": 1,
+   "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
    "alert": false
   },
   "LA County": {
-   "n": null,
-   "total": null,
+   "n": 0,
+   "total": 411,
    "last_hit": null,
    "max_total": 422,
-   "fail_days": 1,
+   "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 47,
+   "zero_days": 48,
    "alert": false
   },
   "Alzheimer's Association": {
    "n": 1,
-   "total": 63,
-   "last_hit": "2026-12-21",
+   "total": 65,
+   "last_hit": "2026-12-22",
    "max_total": 73,
    "fail_days": 0,
    "empty_days": 0,
@@ -779,26 +759,26 @@
    "last_hit": null,
    "max_total": 1,
    "fail_days": 0,
-   "empty_days": 47,
-   "zero_days": 57,
+   "empty_days": 48,
+   "zero_days": 58,
    "alert": false
   },
   "Council on Aging of Southwestern Ohio (AAA)": {
-   "n": null,
-   "total": null,
+   "n": 0,
+   "total": 7,
    "last_hit": "2026-12-03",
    "max_total": 7,
-   "fail_days": 1,
+   "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 15,
+   "zero_days": 16,
    "alert": false
   },
   "Detroit Area Agency on Aging": {
-   "n": null,
-   "total": null,
-   "last_hit": "2026-12-20",
+   "n": 1,
+   "total": 6,
+   "last_hit": "2026-12-22",
    "max_total": 6,
-   "fail_days": 1,
+   "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
    "alert": false
@@ -806,7 +786,7 @@
   "Philadelphia Corporation for Aging (AAA)": {
    "n": 1,
    "total": 6,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
@@ -820,7 +800,7 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 56,
+   "zero_days": 57,
    "alert": false
   },
   "Direction Home Akron Canton (AAA)": {
@@ -830,7 +810,7 @@
    "max_total": 10,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Homage Senior Services (AAA, Snohomish County)": {
@@ -840,7 +820,7 @@
    "max_total": 5,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "USAging job board (AAAs nationwide)": {
@@ -850,7 +830,7 @@
    "max_total": 9,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 56,
+   "zero_days": 57,
    "alert": false
   },
   "ADvancing States job board (aging & disability)": {
@@ -860,13 +840,13 @@
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 55,
+   "zero_days": 56,
    "alert": false
   },
   "Mather": {
    "n": 2,
    "total": 51,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 53,
    "fail_days": 0,
    "empty_days": 0,
@@ -875,8 +855,8 @@
   },
   "Brookdale Senior Living": {
    "n": 1,
-   "total": 1957,
-   "last_hit": "2026-12-21",
+   "total": 1944,
+   "last_hit": "2026-12-22",
    "max_total": 2034,
    "fail_days": 0,
    "empty_days": 0,
@@ -890,7 +870,7 @@
    "max_total": 40,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Help at Home": {
@@ -898,15 +878,15 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 49,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "SCAN Health Plan": {
-   "n": 18,
-   "total": 92,
-   "last_hit": "2026-12-21",
+   "n": 19,
+   "total": 90,
+   "last_hit": "2026-12-22",
    "max_total": 103,
    "fail_days": 0,
    "empty_days": 0,
@@ -914,9 +894,9 @@
    "alert": false
   },
   "Alignment Health": {
-   "n": 11,
-   "total": 52,
-   "last_hit": "2026-12-21",
+   "n": 12,
+   "total": 57,
+   "last_hit": "2026-12-22",
    "max_total": 61,
    "fail_days": 0,
    "empty_days": 0,
@@ -926,7 +906,7 @@
   "Clover Health": {
    "n": 15,
    "total": 51,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 60,
    "fail_days": 0,
    "empty_days": 0,
@@ -934,9 +914,9 @@
    "alert": false
   },
   "Humana / CenterWell": {
-   "n": 90,
-   "total": 106,
-   "last_hit": "2026-12-21",
+   "n": 86,
+   "total": 102,
+   "last_hit": "2026-12-22",
    "max_total": 106,
    "fail_days": 0,
    "empty_days": 0,
@@ -948,7 +928,7 @@
    "total": null,
    "last_hit": "2026-12-03",
    "max_total": 10,
-   "fail_days": 18,
+   "fail_days": 19,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -958,7 +938,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 1080,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -966,7 +946,7 @@
   "Aledade": {
    "n": 31,
    "total": 71,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 71,
    "fail_days": 0,
    "empty_days": 0,
@@ -980,13 +960,13 @@
    "max_total": 2,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Arine": {
    "n": 4,
    "total": 9,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 14,
    "fail_days": 0,
    "empty_days": 0,
@@ -1000,13 +980,13 @@
    "max_total": 1,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 57,
+   "zero_days": 58,
    "alert": false
   },
   "Sunrise Senior Living": {
    "n": 4,
-   "total": 433,
-   "last_hit": "2026-12-21",
+   "total": 432,
+   "last_hit": "2026-12-22",
    "max_total": 598,
    "fail_days": 0,
    "empty_days": 0,
@@ -1018,7 +998,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 230,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1028,7 +1008,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 40,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1038,7 +1018,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 29,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1046,7 +1026,7 @@
   "Planned Parenthood Federation": {
    "n": 7,
    "total": 28,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 29,
    "fail_days": 0,
    "empty_days": 0,
@@ -1060,13 +1040,13 @@
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 14,
+   "zero_days": 15,
    "alert": false
   },
   "ACLU": {
    "n": 3,
    "total": 16,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 20,
    "fail_days": 0,
    "empty_days": 0,
@@ -1074,9 +1054,9 @@
    "alert": false
   },
   "Code for America": {
-   "n": 3,
-   "total": 7,
-   "last_hit": "2026-12-21",
+   "n": 2,
+   "total": 6,
+   "last_hit": "2026-12-22",
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
@@ -1084,9 +1064,9 @@
    "alert": false
   },
   "Nava PBC": {
-   "n": 10,
-   "total": 23,
-   "last_hit": "2026-12-21",
+   "n": 8,
+   "total": 21,
+   "last_hit": "2026-12-22",
    "max_total": 23,
    "fail_days": 0,
    "empty_days": 0,
@@ -1096,7 +1076,7 @@
   "ABCD Boston": {
    "n": 3,
    "total": 73,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 77,
    "fail_days": 0,
    "empty_days": 0,
@@ -1104,19 +1084,19 @@
    "alert": false
   },
   "Year Up United": {
-   "n": null,
-   "total": null,
-   "last_hit": "2026-12-17",
+   "n": 1,
+   "total": 14,
+   "last_hit": "2026-12-22",
    "max_total": 21,
-   "fail_days": 4,
+   "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
-   "alert": true
+   "alert": false
   },
   "American Institutes for Research": {
    "n": 4,
    "total": 28,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 28,
    "fail_days": 0,
    "empty_days": 0,
@@ -1128,7 +1108,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 395,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1138,7 +1118,7 @@
    "total": null,
    "last_hit": "2026-12-13",
    "max_total": 6,
-   "fail_days": 8,
+   "fail_days": 9,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1148,7 +1128,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 23,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1158,7 +1138,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 362,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1168,7 +1148,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 57,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1178,15 +1158,15 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 128,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "Harvard University": {
    "n": 70,
-   "total": 375,
-   "last_hit": "2026-12-21",
+   "total": 365,
+   "last_hit": "2026-12-22",
    "max_total": 384,
    "fail_days": 0,
    "empty_days": 0,
@@ -1194,9 +1174,9 @@
    "alert": false
   },
   "MIT": {
-   "n": 74,
-   "total": 312,
-   "last_hit": "2026-12-21",
+   "n": 76,
+   "total": 313,
+   "last_hit": "2026-12-22",
    "max_total": 318,
    "fail_days": 0,
    "empty_days": 0,
@@ -1206,7 +1186,7 @@
   "Boston University": {
    "n": 34,
    "total": 197,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 221,
    "fail_days": 0,
    "empty_days": 0,
@@ -1216,7 +1196,7 @@
   "Broad Institute": {
    "n": 8,
    "total": 34,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 37,
    "fail_days": 0,
    "empty_days": 0,
@@ -1228,15 +1208,15 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 6,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "UMass Amherst": {
-   "n": 26,
-   "total": 164,
-   "last_hit": "2026-12-21",
+   "n": 27,
+   "total": 159,
+   "last_hit": "2026-12-22",
    "max_total": 168,
    "fail_days": 0,
    "empty_days": 0,
@@ -1248,7 +1228,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 61,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1258,7 +1238,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 86,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1268,25 +1248,25 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 257,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "The Jackson Laboratory": {
-   "n": null,
-   "total": null,
-   "last_hit": "2026-12-06",
-   "max_total": 70,
-   "fail_days": 15,
+   "n": 16,
+   "total": 77,
+   "last_hit": "2026-12-22",
+   "max_total": 77,
+   "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
-   "alert": true
+   "alert": false
   },
   "ADA Forsyth Institute": {
    "n": 1,
    "total": 8,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
@@ -1298,7 +1278,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 134,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1308,7 +1288,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 1018,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1318,7 +1298,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 917,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1328,7 +1308,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 333,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1338,15 +1318,15 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 410,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "Boston Children's Hospital": {
-   "n": 23,
-   "total": 289,
-   "last_hit": "2026-12-21",
+   "n": 22,
+   "total": 282,
+   "last_hit": "2026-12-22",
    "max_total": 303,
    "fail_days": 0,
    "empty_days": 0,
@@ -1358,7 +1338,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 444,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1368,7 +1348,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 363,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1378,7 +1358,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 72,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1388,7 +1368,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 52,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1398,7 +1378,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 100,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1408,15 +1388,15 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 22,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "Wolt": {
    "n": 2,
-   "total": 184,
-   "last_hit": "2026-12-21",
+   "total": 185,
+   "last_hit": "2026-12-22",
    "max_total": 208,
    "fail_days": 0,
    "empty_days": 0,
@@ -1426,7 +1406,7 @@
   "Supercell": {
    "n": 3,
    "total": 32,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 39,
    "fail_days": 0,
    "empty_days": 0,
@@ -1435,8 +1415,8 @@
   },
   "Smartly.io": {
    "n": 5,
-   "total": 65,
-   "last_hit": "2026-12-21",
+   "total": 66,
+   "last_hit": "2026-12-22",
    "max_total": 75,
    "fail_days": 0,
    "empty_days": 0,
@@ -1445,8 +1425,8 @@
   },
   "Oura": {
    "n": 1,
-   "total": 97,
-   "last_hit": "2026-12-21",
+   "total": 99,
+   "last_hit": "2026-12-22",
    "max_total": 107,
    "fail_days": 0,
    "empty_days": 0,
@@ -1454,9 +1434,9 @@
    "alert": false
   },
   "Adyen": {
-   "n": 8,
-   "total": 204,
-   "last_hit": "2026-12-21",
+   "n": 11,
+   "total": 203,
+   "last_hit": "2026-12-22",
    "max_total": 257,
    "fail_days": 0,
    "empty_days": 0,
@@ -1466,7 +1446,7 @@
   "Mollie": {
    "n": 1,
    "total": 42,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 54,
    "fail_days": 0,
    "empty_days": 0,
@@ -1478,7 +1458,7 @@
    "total": null,
    "last_hit": "2026-11-06",
    "max_total": 72,
-   "fail_days": 19,
+   "fail_days": 20,
    "empty_days": 25,
    "zero_days": 25,
    "alert": true
@@ -1486,7 +1466,7 @@
   "N26": {
    "n": 3,
    "total": 21,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 38,
    "fail_days": 0,
    "empty_days": 0,
@@ -1500,13 +1480,13 @@
    "max_total": 394,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 12,
+   "zero_days": 13,
    "alert": false
   },
   "Celonis": {
-   "n": 13,
-   "total": 246,
-   "last_hit": "2026-12-21",
+   "n": 15,
+   "total": 249,
+   "last_hit": "2026-12-22",
    "max_total": 274,
    "fail_days": 0,
    "empty_days": 0,
@@ -1515,8 +1495,8 @@
   },
   "Intercom": {
    "n": 12,
-   "total": 158,
-   "last_hit": "2026-12-21",
+   "total": 159,
+   "last_hit": "2026-12-22",
    "max_total": 160,
    "fail_days": 0,
    "empty_days": 0,
@@ -1525,8 +1505,8 @@
   },
   "Stripe": {
    "n": 9,
-   "total": 734,
-   "last_hit": "2026-12-21",
+   "total": 732,
+   "last_hit": "2026-12-22",
    "max_total": 795,
    "fail_days": 0,
    "empty_days": 0,
@@ -1539,14 +1519,14 @@
    "last_hit": "2026-12-08",
    "max_total": 110,
    "fail_days": 0,
-   "empty_days": 13,
-   "zero_days": 13,
+   "empty_days": 14,
+   "zero_days": 14,
    "alert": true
   },
   "Delivery Hero": {
-   "n": 6,
+   "n": 5,
    "total": 500,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 500,
    "fail_days": 0,
    "empty_days": 0,
@@ -1554,9 +1534,9 @@
    "alert": false
   },
   "Workhuman": {
-   "n": 2,
-   "total": 15,
-   "last_hit": "2026-12-21",
+   "n": 3,
+   "total": 16,
+   "last_hit": "2026-12-22",
    "max_total": 16,
    "fail_days": 0,
    "empty_days": 0,
@@ -1568,7 +1548,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 26,
-   "fail_days": 35,
+   "fail_days": 36,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1576,7 +1556,7 @@
   "University of Helsinki": {
    "n": 1,
    "total": 19,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 24,
    "fail_days": 0,
    "empty_days": 0,
@@ -1585,8 +1565,8 @@
   },
   "Tampere University": {
    "n": 2,
-   "total": 15,
-   "last_hit": "2026-12-21",
+   "total": 13,
+   "last_hit": "2026-12-22",
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
@@ -1595,18 +1575,18 @@
   },
   "University of Oulu": {
    "n": 0,
-   "total": 12,
+   "total": 13,
    "last_hit": "2026-10-25",
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 59,
+   "zero_days": 60,
    "alert": false
   },
   "KTH Royal Institute of Technology": {
-   "n": 21,
-   "total": 118,
-   "last_hit": "2026-12-21",
+   "n": 20,
+   "total": 115,
+   "last_hit": "2026-12-22",
    "max_total": 121,
    "fail_days": 0,
    "empty_days": 0,
@@ -1615,8 +1595,8 @@
   },
   "Karolinska Institutet": {
    "n": 5,
-   "total": 82,
-   "last_hit": "2026-12-21",
+   "total": 90,
+   "last_hit": "2026-12-22",
    "max_total": 93,
    "fail_days": 0,
    "empty_days": 0,
@@ -1625,9 +1605,9 @@
   },
   "Uppsala University": {
    "n": 10,
-   "total": 141,
-   "last_hit": "2026-12-21",
-   "max_total": 141,
+   "total": 143,
+   "last_hit": "2026-12-22",
+   "max_total": 143,
    "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
@@ -1635,18 +1615,18 @@
   },
   "Stockholm University": {
    "n": 3,
-   "total": 36,
-   "last_hit": "2026-12-21",
-   "max_total": 36,
+   "total": 37,
+   "last_hit": "2026-12-22",
+   "max_total": 37,
    "fail_days": 0,
    "empty_days": 0,
    "zero_days": 0,
    "alert": false
   },
   "Lund University": {
-   "n": 7,
-   "total": 133,
-   "last_hit": "2026-12-21",
+   "n": 6,
+   "total": 132,
+   "last_hit": "2026-12-22",
    "max_total": 151,
    "fail_days": 0,
    "empty_days": 0,
@@ -1656,7 +1636,7 @@
   "AcademicTransfer (NL universities)": {
    "n": 5,
    "total": 20,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 20,
    "fail_days": 0,
    "empty_days": 0,
@@ -1666,7 +1646,7 @@
   "Max Planck Society": {
    "n": 5,
    "total": 30,
-   "last_hit": "2026-12-21",
+   "last_hit": "2026-12-22",
    "max_total": 30,
    "fail_days": 0,
    "empty_days": 0,
@@ -1680,7 +1660,7 @@
    "max_total": 10,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 6,
+   "zero_days": 7,
    "alert": false
   }
  },
@@ -2433,6 +2413,32 @@
   },
   {
    "org": "MIT",
+   "title": "Research Scientist 3",
+   "location": "Cambridge, MA",
+   "url": "https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35441&localeCode=en-us",
+   "posted": "Dec 21, 20",
+   "category": "Data",
+   "source": "peopleclick",
+   "sector": "Academia & Research",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "MIT",
+   "title": "Program Scientist 3",
+   "location": "Cambridge, MA",
+   "url": "https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=35439&localeCode=en-us",
+   "posted": "Dec 21, 20",
+   "category": "Data",
+   "source": "peopleclick",
+   "sector": "Academia & Research",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "MIT",
    "title": "Technical Associate I, Yaffe Lab",
    "location": "Cambridge, MA",
    "url": "https://careers.peopleclick.com/careerscp/client_mit/external/jobDetails/jobDetail.html?jobPostId=33359&localeCode=en-us",
@@ -2653,6 +2659,46 @@
    "first_seen": "2026-10-26"
   },
   {
+   "org": "The Jackson Laboratory",
+   "title": "Senior Full Stack Engineer",
+   "location": "5 Locations",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Farmington-Connecticut/Senior-Full-Stack-Developer_JR006424",
+   "posted": "2026-12-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 15,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Workhuman",
+   "title": "AI Principal Engineer",
+   "location": "Dublin, Ireland (HQ)",
+   "url": "https://jobs.ashbyhq.com/workhuman/4841177a-27a1-47c6-8f47-60a1a199523e",
+   "posted": "2026-12-22",
+   "category": "AI",
+   "source": "ashby",
+   "abroad": "Ireland",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "MA state: Northern Essex Comm College",
+   "title": "EDP Systems Analyst I",
+   "location": "Lawrence; Haverhill, MA",
+   "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008S0",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "taleo",
+   "sector": "Government & Public Sector",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
    "org": "MA state: Wrentham Developmental Center",
    "title": "Behavioral Direct Care Worker II - Evaluation & Stabilization Program- Full and Part time - Continuous Posting",
    "location": "Wrentham, MA",
@@ -2666,6 +2712,58 @@
    "first_seen": "2026-10-26"
   },
   {
+   "org": "SCAN Health Plan",
+   "title": "Digital Marketing Coordinator",
+   "location": "2 Locations",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Home-Office---California/Digital-Marketing-Coordinator_JR4010-1",
+   "posted": "2026-12-21",
+   "category": "IT",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Remote Business Solutions Engineer \u2013 Provider Data Management",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Remote-Business-Solutions-Engineer---Provider-Data-Management_R2806-1",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Sr Manager, Contract Management Systems & Operations - Remote",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Manager--Contract-Management-Systems---Operations---Remote_R2688-1",
+   "posted": "2026-12-21",
+   "category": "IT",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 7,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Senior Business Intelligence Engineer",
+   "location": "Remote, Nationwide, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-437624",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
    "org": "Humana / CenterWell",
    "title": "Principal, Cyber Threat Intelligence",
    "location": "Louisville, Kentucky, United States of America",
@@ -2677,6 +2775,71 @@
    "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-12-21"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Senior Software Engineer",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-436676",
+   "posted": "2026-12-21",
+   "category": "Software",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-11-21"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Lead Technology Leadership Professional",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-435948",
+   "posted": "2026-12-21",
+   "category": "IT",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-03"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Big Data Software Engineer",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-436474",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-11-26"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Senior Software Engineer",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-438044",
+   "posted": "2026-12-21",
+   "category": "Software",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-08"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Lead Full Stack Engineer - NBA",
+   "location": "Boston, Massachusetts, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-421128",
+   "posted": "2026-12-21",
+   "category": "Software",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-10-26"
   },
   {
    "org": "Aledade",
@@ -2703,6 +2866,58 @@
    "citizen_req": false,
    "years_req": 10,
    "first_seen": "2026-12-21"
+  },
+  {
+   "org": "Aledade",
+   "title": "Staff BI Analyst",
+   "location": "Washington DC",
+   "url": "https://jobs.lever.co/aledade/f69cafce-6e49-4c2c-b1c5-58f12b2a8922",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "lever",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 10,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Nava PBC",
+   "title": "Software Engineer (AWS Connect)",
+   "location": "Remote",
+   "url": "https://job-boards.greenhouse.io/navapbc/jobs/4562240009",
+   "posted": "2026-12-21",
+   "category": "Software",
+   "source": "greenhouse",
+   "sector": "Nonprofit & Civic",
+   "citizen_req": true,
+   "years_req": 5,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Harvard University",
+   "title": "Faculty Information and Reporting Analyst, Division of Research and Faculty Development",
+   "location": "Boston, US",
+   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017571016",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "smartrecruiters",
+   "sector": "Academia & Research",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Harvard University",
+   "title": "Bioinformatics Analyst & Trainer",
+   "location": "Boston, US",
+   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017570966",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "smartrecruiters",
+   "sector": "Academia & Research",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Harvard University",
@@ -2755,6 +2970,60 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-21"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Senior Financial Analyst",
+   "location": "2 Locations",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Senior-Financial-Analyst_JR006452",
+   "posted": "2026-12-21",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 8,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Director, Engineering & Capital Projects",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Director--Engineering---Capital-Projects_JR005671",
+   "posted": "2026-12-21",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 15,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Celonis",
+   "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+   "location": "Remote, Germany, Berlin",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003",
+   "posted": "2026-12-21",
+   "category": "AI",
+   "source": "greenhouse",
+   "abroad": "Germany",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Celonis",
+   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
+   "location": "Remote, Germany, Berlin",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003",
+   "posted": "2026-12-21",
+   "category": "AI",
+   "source": "greenhouse",
+   "abroad": "Germany",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Harvard University",
@@ -2978,19 +3247,6 @@
    "first_seen": "2026-12-19"
   },
   {
-   "org": "Humana / CenterWell",
-   "title": "Lead Software Engineer \u2013 Enterprise Observability",
-   "location": "Dallas, Texas, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-433841",
-   "posted": "2026-12-18",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-19"
-  },
-  {
    "org": "Aledade",
    "title": "Senior Data Platform Engineer II (Snowflake)",
    "location": "Remote, United States",
@@ -3054,6 +3310,19 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-19"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Technical Support Specialist I",
+   "location": "Farmington, Connecticut",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Farmington-Connecticut/Technical-Support-Specialist-I_JR006440",
+   "posted": "2026-12-18",
+   "category": "IT",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 4,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Supercell",
@@ -3150,19 +3419,6 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Lead Full Stack Engineer",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-440717",
-   "posted": "2026-12-17",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-18"
-  },
-  {
-   "org": "Humana / CenterWell",
    "title": "Director, IT Portfolio Management - Core Admin, Claims & Medicare",
    "location": "Louisville, Kentucky, United States of America",
    "url": "https://careers.humana.com/us/en/job/R-439483",
@@ -3178,7 +3434,20 @@
    "org": "Humana / CenterWell",
    "title": "Senior Software Engineer",
    "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-440677",
+   "url": "https://careers.humana.com/us/en/job/R-440679",
+   "posted": "2026-12-17",
+   "category": "Software",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-18"
+  },
+  {
+   "org": "Humana / CenterWell",
+   "title": "Lead Full Stack Engineer",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-440717",
    "posted": "2026-12-17",
    "category": "Software",
    "source": "phenom",
@@ -3191,7 +3460,7 @@
    "org": "Humana / CenterWell",
    "title": "Senior Software Engineer",
    "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-440679",
+   "url": "https://careers.humana.com/us/en/job/R-440677",
    "posted": "2026-12-17",
    "category": "Software",
    "source": "phenom",
@@ -3215,11 +3484,11 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Senior Cyber Security Engineer (PAM)",
+   "title": "Manager, Cybersecurity Operations Center",
    "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-437692",
+   "url": "https://careers.humana.com/us/en/job/R-440481",
    "posted": "2026-12-17",
-   "category": "Software",
+   "category": "IT",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
@@ -3228,11 +3497,11 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Manager, Cybersecurity Operations Center",
+   "title": "Senior Cyber Security Engineer (PAM)",
    "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-440481",
+   "url": "https://careers.humana.com/us/en/job/R-437692",
    "posted": "2026-12-17",
-   "category": "IT",
+   "category": "Software",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
@@ -3306,19 +3575,6 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Technology Lead-Finance",
-   "location": "Remote, Nationwide, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-434399",
-   "posted": "2026-12-16",
-   "category": "IT",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-09"
-  },
-  {
-   "org": "Humana / CenterWell",
    "title": "Senior Software Engineer - NBA",
    "location": "Remote, Nationwide, United States of America",
    "url": "https://careers.humana.com/us/en/job/R-426818",
@@ -3371,19 +3627,6 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Senior Software Engineer",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-440675",
-   "posted": "2026-12-16",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-17"
-  },
-  {
-   "org": "Humana / CenterWell",
    "title": "Director, Quality Engineering, Primary Care",
    "location": "New York, New York, United States of America",
    "url": "https://careers.humana.com/us/en/job/R-432222",
@@ -3397,6 +3640,19 @@
   },
   {
    "org": "Humana / CenterWell",
+   "title": "Senior Software Engineer",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-440675",
+   "posted": "2026-12-16",
+   "category": "Software",
+   "source": "phenom",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "org": "Humana / CenterWell",
    "title": "Senior Cloud Services Engineer",
    "location": "Louisville, Kentucky, United States of America",
    "url": "https://careers.humana.com/us/en/job/R-433738",
@@ -3406,45 +3662,6 @@
    "sector": "Healthcare",
    "citizen_req": false,
    "years_req": null,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "org": "Nava PBC",
-   "title": "Engineering Manager (Data) & Databricks Subject Matter Expert (SME)",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/navapbc/jobs/4556333009",
-   "posted": "2026-12-16",
-   "category": "Data",
-   "source": "greenhouse",
-   "sector": "Nonprofit & Civic",
-   "citizen_req": true,
-   "years_req": 8,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "org": "Nava PBC",
-   "title": "Salesforce Admin",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/navapbc/jobs/4547202009",
-   "posted": "2026-12-16",
-   "category": "IT",
-   "source": "greenhouse",
-   "sector": "Nonprofit & Civic",
-   "citizen_req": true,
-   "years_req": 4,
-   "first_seen": "2026-12-16"
-  },
-  {
-   "org": "Nava PBC",
-   "title": "Senior Software Engineer (Salesforce)",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/navapbc/jobs/4546808009",
-   "posted": "2026-12-16",
-   "category": "Software",
-   "source": "greenhouse",
-   "sector": "Nonprofit & Civic",
-   "citizen_req": true,
-   "years_req": 10,
    "first_seen": "2026-12-16"
   },
   {
@@ -3827,32 +4044,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "org": "Alignment Health",
-   "title": "Performance Data Analyst",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Performance-Data-Analyst_R2898",
-   "posted": "2026-12-14",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-15"
-  },
-  {
-   "org": "Humana / CenterWell",
-   "title": "Senior Software Engineer",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-436922",
-   "posted": "2026-12-14",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-15"
-  },
-  {
    "org": "Humana / CenterWell",
    "title": "Lead IT Portfolio Management, Consumer Digital",
    "location": "Dallas, Texas, United States of America",
@@ -3929,6 +4120,19 @@
    "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-12-15"
+  },
+  {
+   "org": "Year Up United",
+   "title": "Digital Product Manager, Enterprise Applications",
+   "location": "10 Locations",
+   "url": "https://yearup.wd503.myworkdayjobs.com/en-US/YearUp/job/Boston/Digital-Product-Manager--Enterprise-Applications_R3216",
+   "posted": "2026-12-14",
+   "category": "IT",
+   "source": "workday",
+   "sector": "Nonprofit & Civic",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Harvard University",
@@ -4129,19 +4333,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "org": "Harvard University",
-   "title": "Research Associate, AI and Cities Lab, Division of Research and Faculty Development",
-   "location": "Boston, US",
-   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017399269",
-   "posted": "2026-12-11",
-   "category": "AI",
-   "source": "smartrecruiters",
-   "sector": "Academia & Research",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-12"
-  },
-  {
    "org": "Mollie",
    "title": "Analytics Engineer II",
    "location": "Amsterdam",
@@ -4188,19 +4379,6 @@
    "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008HS",
    "posted": "2026-12-10",
    "category": "IT",
-   "source": "taleo",
-   "sector": "Government & Public Sector",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-11"
-  },
-  {
-   "org": "MA state: DCR - Engineering and Planning",
-   "title": "Civil Engineer VI - Coastal & Waterways Engineer",
-   "location": "Boston, MA",
-   "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008IM",
-   "posted": "2026-12-10",
-   "category": "Software",
    "source": "taleo",
    "sector": "Government & Public Sector",
    "citizen_req": null,
@@ -4509,19 +4687,6 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Senior Software Engineer",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-438044",
-   "posted": "2026-12-08",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-08"
-  },
-  {
-   "org": "Humana / CenterWell",
    "title": "Senior Software Quality Engineer",
    "location": "Louisville, Kentucky, United States of America",
    "url": "https://careers.humana.com/us/en/job/R-433989",
@@ -4618,19 +4783,6 @@
    "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017320176",
    "posted": "2026-12-08",
    "category": "Data",
-   "source": "smartrecruiters",
-   "sector": "Academia & Research",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-08"
-  },
-  {
-   "org": "Harvard University",
-   "title": "Research Associate - Data Science and AI for Leaders, Division of Research and Faculty Development",
-   "location": "Boston, US",
-   "url": "https://jobs.smartrecruiters.com/HarvardUniversity/3743990017316684",
-   "posted": "2026-12-08",
-   "category": "AI",
    "source": "smartrecruiters",
    "sector": "Academia & Research",
    "citizen_req": null,
@@ -4772,19 +4924,6 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-08"
-  },
-  {
-   "org": "MA state: Off of the State Comptrollers",
-   "title": "Financial Data Analyst I",
-   "location": "Boston, MA",
-   "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008FY",
-   "posted": "2026-12-07",
-   "category": "Data",
-   "source": "taleo",
-   "sector": "Government & Public Sector",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-07"
   },
   {
    "org": "MA state: Dept of Environmental  Protect",
@@ -4931,6 +5070,19 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-05"
+  },
+  {
+   "org": "City of Boston - Police Department",
+   "title": "Community Compstat Analyst",
+   "location": "Boston Police Headquarters - 1 Schroeder Plaza",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5569358-0",
+   "posted": "2026-12-04",
+   "category": "Data",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Mather",
@@ -5089,6 +5241,32 @@
    "first_seen": "2026-12-04"
   },
   {
+   "org": "City of Boston - Police Department",
+   "title": "Criminal Intelligence Analyst (Statistical Analyst)",
+   "location": "Boston Police Headquarters - 1 Schroeder Plaza",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5563057-0",
+   "posted": "2026-12-03",
+   "category": "Data",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "City of Boston - Department of Innovation and Technology",
+   "title": "Chief Digital Officer",
+   "location": "Boston City Hall - 1 City Hall Sq",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5563502-0",
+   "posted": "2026-12-03",
+   "category": "IT",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
    "org": "NYC Department for the Aging",
    "title": "Director of Data Governance",
    "location": "2 Lafayette St., N.Y., NY",
@@ -5155,9 +5333,9 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Software Engineer 2",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-432732",
+   "title": "Senior User Interface Design Engineer",
+   "location": "New York, New York, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-427079",
    "posted": "2026-12-03",
    "category": "Software",
    "source": "phenom",
@@ -5181,9 +5359,9 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Senior User Interface Design Engineer",
-   "location": "New York, New York, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-427079",
+   "title": "Software Engineer 2",
+   "location": "Louisville, Kentucky, United States of America",
+   "url": "https://careers.humana.com/us/en/job/R-432732",
    "posted": "2026-12-03",
    "category": "Software",
    "source": "phenom",
@@ -5217,6 +5395,20 @@
    "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-12-04"
+  },
+  {
+   "org": "Adyen",
+   "title": "Principal Product Manager -  Data Foundations",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/8396282",
+   "posted": "2026-12-03",
+   "category": "Data",
+   "source": "greenhouse",
+   "abroad": "Netherlands",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Stripe",
@@ -5259,17 +5451,17 @@
    "first_seen": "2026-12-09"
   },
   {
-   "org": "Humana / CenterWell",
-   "title": "Lead Technology Leadership Professional",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-435948",
+   "org": "City of Boston - Auditing Department",
+   "title": "Senior Analyst - Accounting",
+   "location": "Boston City Hall - 1 City Hall Sq",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5555926-0",
    "posted": "2026-12-02",
-   "category": "IT",
-   "source": "phenom",
-   "sector": "Healthcare",
+   "category": "Data",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
    "citizen_req": false,
    "years_req": null,
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-22"
   },
   {
    "org": "American Institutes for Research",
@@ -5333,19 +5525,6 @@
    "source": "taleo",
    "sector": "Government & Public Sector",
    "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-02"
-  },
-  {
-   "org": "Humana / CenterWell",
-   "title": "Associate Director of HR Technology",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-438188",
-   "posted": "2026-12-01",
-   "category": "IT",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-12-02"
   },
@@ -5546,6 +5725,19 @@
    "first_seen": "2026-12-02"
   },
   {
+   "org": "The Jackson Laboratory",
+   "title": "Associate Project Manager - Data Governance",
+   "location": "7 Locations",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Farmington-Connecticut/Associate-Project-Manager---Data-Governance_JR006427",
+   "posted": "2026-11-30",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
    "org": "Delivery Hero",
    "title": "Senior Data Scientist - (Global Search, Consumer)",
    "location": "Berlin, DE",
@@ -5605,19 +5797,6 @@
    "url": "https://careers.humana.com/us/en/job/R-437488",
    "posted": "2026-11-25",
    "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-11-26"
-  },
-  {
-   "org": "Humana / CenterWell",
-   "title": "Big Data Software Engineer",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-436474",
-   "posted": "2026-11-25",
-   "category": "Data",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
@@ -5836,19 +6015,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "org": "Humana / CenterWell",
-   "title": "Lead Full Stack Engineer - NBA",
-   "location": "Boston, Massachusetts, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-421128",
-   "posted": "2026-11-23",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-10-26"
-  },
-  {
    "org": "Aledade",
    "title": "EHR Optimization Manager, RCM Team",
    "location": "Bethesda, MD",
@@ -6005,6 +6171,318 @@
    "first_seen": "2026-11-23"
   },
   {
+   "org": "The Jackson Laboratory",
+   "title": "Associate Research Scientist",
+   "location": "Farmington, Connecticut",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Farmington-Connecticut/Associate-Research-Scientist_JR006365",
+   "posted": "2026-11-23",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 2,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "City of Boston - Mayor's Office",
+   "title": "Senior Digital Producer & Editor",
+   "location": "Boston City Hall - 1 City Hall Sq",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5553999-0",
+   "posted": "2026-11-22",
+   "category": "IT",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "City of Boston - Boston Public Library",
+   "title": "Teen Technology Coordinator",
+   "location": "BPL Central Library - 700 Boylston Street",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5523828-0",
+   "posted": "2026-11-22",
+   "category": "IT",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Health Plan Data Scientist",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Health-Plan-Data-Scientist_JR3242",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 3,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Senior Manager, Pharmacy Analytics",
+   "location": "Remote, US",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Remote-US/Senior-Manager--Data-Analytics_JR3358",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "AI Product Owner",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/AI-Feature-Lead_JR2948",
+   "posted": "2026-11-22",
+   "category": "AI",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Principal Software Engineer & Architect",
+   "location": "Remote, US",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Remote-US/AI---Cloud-Architect_JR2018",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "AI Engineering Manager",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/AI-Engineering-Manager_JR3167",
+   "posted": "2026-11-22",
+   "category": "AI",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 8,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Configuration Analyst II",
+   "location": "2 Locations",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Senior Staff Solution Engineer",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Staff-Solution-Engineer_JR3872",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Senior Manager, Platform Engineering",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Manager--Platform-Engineering_JR3626-1",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 18,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Sr Software Engineer, CRM",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Sr-Software-Engineer--CRM_JR2334",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Senior Staff Software Engineer",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Staff-Software-Engineer_JR3124",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 10,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Staff Software Engineer, Power Automation",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Staff-Software-Engineer--Power-Automation_JR3048",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 8,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Technology Product Manager",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Technology-Product-Manager_JR3039",
+   "posted": "2026-11-22",
+   "category": "IT",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Senior Staff Software Engineer",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Staff-Software-Engineer_JR3733",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": 10,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "SCAN Health Plan",
+   "title": "Director, Forward-Deployed AI Transformation",
+   "location": "Long Beach Office 3800",
+   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Director--Forward-Deployed-AI-Transformation_JR3220",
+   "posted": "2026-11-22",
+   "category": "AI",
+   "source": "workday",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Data Scientist \u2013 CAHPS Analytic",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Data-Scientist_R2480",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 2,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Data Scientist - HOS Analytics",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Data-Scientist---HOS-Analytics_R2481-1",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 2,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Senior Engineer & Data Architect, Financial Systems",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-Engineer---Data-Architect--Financial-Systems_R2234",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 8,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Sr Director, Provider Data Management & Credentialing",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Director--Provider-Data-Management---Credentialing_R2774",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 10,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Director, Analytics & Reporting",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Director--Analytics---Reporting_R2436",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 12,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Senior AI Automation Engineer",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-AI-Automation-Engineer_R2191",
+   "posted": "2026-11-22",
+   "category": "AI",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 8,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "org": "Alignment Health",
+   "title": "Sr. Analyst, Financial Systems: Oracle EPM and FP&A",
+   "location": "Anywhere in the U.S.",
+   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Analyst--Financial-Systems--Oracle-EPM-and-FP-A_R2235",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Healthcare",
+   "citizen_req": false,
+   "years_req": 6,
+   "first_seen": "2026-12-05"
+  },
+  {
    "org": "Clover Health",
    "title": "Senior Software Developer, Agentic AI - Canada",
    "location": "Remote - Canada",
@@ -6018,284 +6496,11 @@
    "first_seen": "2026-11-23"
   },
   {
-   "org": "SCAN Health Plan",
-   "title": "Health Plan Data Scientist",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Health-Plan-Data-Scientist_JR3242",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 3,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Senior Manager, Pharmacy Analytics",
-   "location": "Remote, US",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Remote-US/Senior-Manager--Data-Analytics_JR3358",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "AI Product Owner",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/AI-Feature-Lead_JR2948",
-   "posted": "2026-11-21",
-   "category": "AI",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Principal Software Engineer & Architect",
-   "location": "Remote, US",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Remote-US/AI---Cloud-Architect_JR2018",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "AI Engineering Manager",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/AI-Engineering-Manager_JR3167",
-   "posted": "2026-11-21",
-   "category": "AI",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 8,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Configuration Analyst II",
-   "location": "2 Locations",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Senior Staff Solution Engineer",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Staff-Solution-Engineer_JR3872",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Senior Manager, Platform Engineering",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Manager--Platform-Engineering_JR3626-1",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 18,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Sr Software Engineer, CRM",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Sr-Software-Engineer--CRM_JR2334",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Senior Staff Software Engineer",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Staff-Software-Engineer_JR3124",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 10,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Staff Software Engineer, Power Automation",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Staff-Software-Engineer--Power-Automation_JR3048",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 8,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Technology Product Manager",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Technology-Product-Manager_JR3039",
-   "posted": "2026-11-21",
-   "category": "IT",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Senior Staff Software Engineer",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Staff-Software-Engineer_JR3733",
-   "posted": "2026-11-21",
-   "category": "Software",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": 10,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "SCAN Health Plan",
-   "title": "Director, Forward-Deployed AI Transformation",
-   "location": "Long Beach Office 3800",
-   "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Director--Forward-Deployed-AI-Transformation_JR3220",
-   "posted": "2026-11-21",
-   "category": "AI",
-   "source": "workday",
-   "sector": "Aging Services",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Data Scientist \u2013 CAHPS Analytic",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Data-Scientist_R2480",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 2,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Data Scientist - HOS Analytics",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Data-Scientist---HOS-Analytics_R2481-1",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 2,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Senior Engineer & Data Architect, Financial Systems",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-Engineer---Data-Architect--Financial-Systems_R2234",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 8,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Sr Director, Provider Data Management & Credentialing",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Director--Provider-Data-Management---Credentialing_R2774",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 10,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Director, Analytics & Reporting",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Director--Analytics---Reporting_R2436",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 12,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Senior AI Automation Engineer",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-AI-Automation-Engineer_R2191",
-   "posted": "2026-11-21",
-   "category": "AI",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 8,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "org": "Alignment Health",
-   "title": "Sr. Analyst, Financial Systems: Oracle EPM and FP&A",
-   "location": "Anywhere in the U.S.",
-   "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Analyst--Financial-Systems--Oracle-EPM-and-FP-A_R2235",
-   "posted": "2026-11-21",
-   "category": "Data",
-   "source": "workday",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 6,
-   "first_seen": "2026-12-05"
-  },
-  {
    "org": "Sunrise Senior Living",
    "title": "Community Technology Operations Analyst",
    "location": "McLean, VA - Community Support Office",
    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/en-US/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/Community-Technology-Operations-Analyst_JR128463-1",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "category": "Data",
    "source": "workday",
    "sector": "Aging Services",
@@ -6308,7 +6513,7 @@
    "title": "Senior DevOps and Application Engineer",
    "location": "McLean, VA - Community Support Office",
    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/en-US/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/Senior-DevOps-and-Application-Engineer_JR130349",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6321,13 +6526,143 @@
    "title": "IT Desktop Support Specialist",
    "location": "McLean, VA - Community Support Office",
    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/en-US/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/IT-Desktop-Support-Specialist_JR127187",
-   "posted": "2026-11-21",
+   "posted": "2026-11-22",
    "category": "IT",
    "source": "workday",
    "sector": "Aging Services",
    "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-12-05"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Engineering Technician - Automation & Mechanical Systems",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Engineering-Technician---Automation---Mechanical-Systems_JR006333",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 3,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Senior Quality Engineer",
+   "location": "Farmington, Connecticut",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Farmington-Connecticut/Senior-Quality-Engineer_JR006322",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Scientist - Neurodegeneration Models",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Scientist---Neurodegeneration-Models_JR006343",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 4,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Scientist- CBA",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Scientist--CBA_JR006168",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Senior Scientist - Humanized Mouse and B Cell Immunology",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Senior-Scientist---Humanized-Mouse-and-B-Cell-Immunology_JR006342",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 6,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Senior Program Manager, Scientist",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Senior-Program-Manager--Scientist_JR005893",
+   "posted": "2026-11-22",
+   "category": "Data",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 6,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Plant Chief Engineer",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Plant-Chief-Engineer_JR006392",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 10,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Senior Manager, IT Applications - Research",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Senior-Manager--IT-Applications---Research_JR006309",
+   "posted": "2026-11-22",
+   "category": "IT",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Mechanical Engineer - Research & Development",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Mechanical-Engineer---Research---Development_JR006332",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "The Jackson Laboratory",
+   "title": "Engineering Technician - Automation & Mechanical Systems",
+   "location": "Bar Harbor, Maine",
+   "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Engineering-Technician---Automation---Mechanical-Systems_JR006334",
+   "posted": "2026-11-22",
+   "category": "Software",
+   "source": "workday",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": 3,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "MA state: Mass Dept of Transportation",
@@ -6356,17 +6691,17 @@
    "first_seen": "2026-11-21"
   },
   {
-   "org": "MA state: Exec Off & Office of Court Mgt",
-   "title": "Security Systems Technician",
-   "location": "Boston, MA",
-   "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=26000852",
+   "org": "City of Boston - Mayor's Office",
+   "title": "Digital Production Assistant",
+   "location": "Boston City Hall - 1 City Hall Sq",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5554006-0",
    "posted": "2026-11-20",
    "category": "IT",
-   "source": "taleo",
+   "source": "neogov",
    "sector": "Government & Public Sector",
-   "citizen_req": null,
+   "citizen_req": false,
    "years_req": null,
-   "first_seen": "2026-11-20"
+   "first_seen": "2026-12-22"
   },
   {
    "org": "NYC Department for the Aging",
@@ -6406,32 +6741,6 @@
    "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-11-25"
-  },
-  {
-   "org": "Humana / CenterWell",
-   "title": "Senior Software Engineer",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-436676",
-   "posted": "2026-11-20",
-   "category": "Software",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "org": "Humana / CenterWell",
-   "title": "Lead Technology Professional",
-   "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-435320",
-   "posted": "2026-11-20",
-   "category": "IT",
-   "source": "phenom",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": null,
-   "first_seen": "2026-11-20"
   },
   {
    "org": "Humana / CenterWell",
@@ -6814,6 +7123,19 @@
    "first_seen": "2026-11-17"
   },
   {
+   "org": "City of Boston - Department of Innovation and Technology",
+   "title": "Senior Applications Engineer",
+   "location": "Boston City Hall - 1 City Hall Sq",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5525300-0",
+   "posted": "2026-11-16",
+   "category": "Software",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
    "org": "Mather",
    "title": "Assistant Vice President, Information Technology",
    "location": "Mather HQ (Evanston, IL)",
@@ -6934,17 +7256,17 @@
    "first_seen": "2026-11-16"
   },
   {
-   "org": "AlayaCare",
-   "title": "AI Transformation Lead, Marketing",
-   "location": "Toronto, Canada",
-   "url": "https://alayacare.com/open-positions?gh_jid=8943042002",
-   "posted": "2026-11-13",
-   "category": "AI",
-   "source": "greenhouse",
-   "sector": "Tech / Software",
+   "org": "City of Boston - Department of Innovation and Technology",
+   "title": "Senior Front-end Software Engineer",
+   "location": "Boston City Hall - 1 City Hall Sq",
+   "url": "https://www.governmentjobs.com/careers/boston/jobs/5529757-0",
+   "posted": "2026-11-15",
+   "category": "Software",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
    "citizen_req": false,
    "years_req": null,
-   "first_seen": "2026-11-14"
+   "first_seen": "2026-12-22"
   },
   {
    "org": "HHAeXchange",
@@ -7334,20 +7656,6 @@
    "category": "Data",
    "source": "smartrecruiters",
    "sector": "Academia & Research",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-11-06"
-  },
-  {
-   "org": "Delivery Hero",
-   "title": "Pricing Analyst - Global Pricing(Korean Speaker)",
-   "location": "Berlin, DE",
-   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000159872706",
-   "posted": "2026-11-05",
-   "category": "Data",
-   "source": "smartrecruiters",
-   "abroad": "Germany",
-   "sector": "Tech / Software",
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-11-06"
@@ -8046,12 +8354,12 @@
   {
    "org": "Smartly.io",
    "title": "Senior Software Engineer - AI Platform",
-   "location": "Berlin, Berlin, Germany",
-   "url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126660004",
+   "location": "Helsinki, Uusimaa, Finland",
+   "url": "https://job-boards.greenhouse.io/smartlyio/jobs/6218155004",
    "posted": "2026-10-06",
    "category": "AI",
    "source": "greenhouse",
-   "abroad": "Germany",
+   "abroad": "Finland",
    "sector": "Tech / Software",
    "citizen_req": false,
    "years_req": 5,
@@ -8060,12 +8368,12 @@
   {
    "org": "Smartly.io",
    "title": "Senior Software Engineer - AI Platform",
-   "location": "Helsinki, Uusimaa, Finland",
-   "url": "https://job-boards.greenhouse.io/smartlyio/jobs/6218155004",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126660004",
    "posted": "2026-10-06",
    "category": "AI",
    "source": "greenhouse",
-   "abroad": "Finland",
+   "abroad": "Germany",
    "sector": "Tech / Software",
    "citizen_req": false,
    "years_req": 5,
@@ -8532,19 +8840,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "org": "Code for America",
-   "title": "Staff Software Engineer",
-   "location": "Remote (in the U.S.)",
-   "url": "https://job-boards.greenhouse.io/codeforamerica/jobs/8165204",
-   "posted": "2026-08-31",
-   "category": "Software",
-   "source": "greenhouse",
-   "sector": "Nonprofit & Civic",
-   "citizen_req": false,
-   "years_req": 7,
-   "first_seen": "2026-09-29"
-  },
-  {
    "org": "Adyen",
    "title": "Supply Chain Data Engineer & Integration Manager",
    "location": "Amsterdam",
@@ -8956,19 +9251,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "org": "Aledade",
-   "title": "Senior Technical Product Manager (AI Data Platform), Remote",
-   "location": "Remote, United States",
-   "url": "https://jobs.lever.co/aledade/946d319e-f8c4-4d11-835d-59db22227213",
-   "posted": "2026-04-09",
-   "category": "AI",
-   "source": "lever",
-   "sector": "Healthcare",
-   "citizen_req": false,
-   "years_req": 8,
-   "first_seen": "2026-10-26"
-  },
-  {
    "org": "Intercom",
    "title": "Senior Engineering Manager, AI Models Infrastructure",
    "location": "Dublin, Ireland; London, England",
@@ -9212,6 +9494,34 @@
    "first_seen": "2026-12-12"
   },
   {
+   "org": "Adyen",
+   "title": "Data Engineer",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/6720006",
+   "posted": "2025-06-27",
+   "category": "Data",
+   "source": "greenhouse",
+   "abroad": "Netherlands",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": 3,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Adyen",
+   "title": "Senior Data Engineer",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/adyen/jobs/6919020",
+   "posted": "2025-06-27",
+   "category": "Data",
+   "source": "greenhouse",
+   "abroad": "Netherlands",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": 7,
+   "first_seen": "2026-12-22"
+  },
+  {
    "org": "Intercom",
    "title": "Principal Machine Learning Scientist",
    "location": "Dublin, Ireland",
@@ -9222,7 +9532,7 @@
    "abroad": "Ireland",
    "sector": "Tech / Software",
    "citizen_req": false,
-   "years_req": 8,
+   "years_req": 10,
    "first_seen": "2026-12-12"
   },
   {
@@ -9265,6 +9575,32 @@
    "citizen_req": false,
    "years_req": null,
    "first_seen": "2026-12-19"
+  },
+  {
+   "org": "Atlanta Regional Commission - Office of the Chief Information Technology Officer / Information Technology",
+   "title": "Senior Full-Stack Application Developer / Technical Lead",
+   "location": "See posting",
+   "url": "https://www.governmentjobs.com/careers/atlantaregional/jobs/5585635/senior-full-stack-application-developer-technical-lead",
+   "posted": null,
+   "category": "Software",
+   "source": "neogov",
+   "sector": "Government & Public Sector",
+   "citizen_req": null,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "Detroit Area Agency on Aging",
+   "title": "Information Technology Specialist - FT / In-person",
+   "location": "Detroit, MI",
+   "url": "https://secure.entertimeonline.com/ta/DETARE.careers?ShowJob=922888896",
+   "posted": null,
+   "category": "IT",
+   "source": "ukg-ready",
+   "sector": "Aging Services",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Arine",
@@ -9905,6 +10241,19 @@
   },
   {
    "org": "UMass Amherst",
+   "title": "Research Analyst",
+   "location": "Amherst, MA",
+   "url": "https://careers.pageuppeople.com/1232/cw/en-us/job/510469",
+   "posted": null,
+   "category": "Data",
+   "source": "rss",
+   "sector": "Academia & Research",
+   "citizen_req": false,
+   "years_req": null,
+   "first_seen": "2026-12-22"
+  },
+  {
+   "org": "UMass Amherst",
    "title": "Post Doctoral Research Associate - Soil Systems",
    "location": "Amherst, MA",
    "url": "https://careers.pageuppeople.com/1232/cw/en-us/job/510410",
@@ -10243,29 +10592,29 @@
   },
   {
    "org": "Boston Children's Hospital",
-   "title": "Healthcare Data Analyst I",
-   "location": "<p><strong>Position/ Department Summary</strong><br>The Musculoskeletal Digital Innovation and Informatics Program (<a href=\"https://www.musculoskeletal.ai/\">www.musculoskeletal.ai</a>) at the Department of Orthopedics and Sports Medicine at Boston Children\u2019s Hospital and Harvard Medical School has an immediate opening for a motivated Healthcare Data Analyst I to work with a multidisciplinary team of biomedical engineers, orthopedic surgeons, and computer and data scientists to contribute to development of data pipelines to process electronic medical records to assist with clinical care, research and operation. This opportunity is primarily focused on applied and translational data analysis with immediate impact on clinical care of patients with a range of musculoskeletal conditions, through publication of novel findings and development of computational tools used by clinicians.<br><br><strong>Key Responsibilities:&nbsp;</strong></p><ul><li>Design, develop, maintain, and optimize research databases, reporting systems, dashboards, and analytical tools supporting SPORTI research programs.&nbsp;</li><li>Collaborate with investigators, coordinators, statisticians, and administrative staff to ensure data systems and reports are accurate, interpretable, and aligned with study objectives.&nbsp;</li><li>Develop and maintain REDCap projects, data dictionaries, validation rules, database specifications, and related documentation to support standardized data management practices.&nbsp;</li><li>Perform data validation, quality assurance, discrepancy resolution, and data cleaning activities to ensure data integrity and analysis readiness.&nbsp;</li><li>Create and maintain reports, dashboards, visualizations, and study metrics related to enrollment, follow-up completion, data quality, site performance, and research outcomes.&nbsp;</li><li>Prepare, validate, and document datasets for statistical analysis, abstracts, manuscripts, grant applications, and presentations.&nbsp;</li><li>Support multicenter studies and registries by coordinating database activities, site onboarding, data harmonization, quality monitoring, discrepancy resolution, and reporting, including studies where SPORTI serves as the Data Coordinating Center.&nbsp;</li><li>Maintain large research databases and repositories, supporting database standards, key data elements, workflow documentation, and operational continuity across projects and staff transitions.&nbsp;</li><li>Develop standardized workflows, SOPs, training materials, and best practices that improve consistency, efficiency, and data quality across SPORTI programs.&nbsp;&nbsp;</li></ul><p>&nbsp;<br><strong>Minimum Qualifications&nbsp;<br>Education:&nbsp;</strong></p><ul><li>Bachelor\u2019s degree in Computer Science or a related field is required. Master\u2019s degree is preferred.&nbsp;</li></ul><strong>Experience:&nbsp;</strong><ul><li>Expertise in Python programming is required.&nbsp;</li><li>Expertise in SQL and database querying is required.&nbsp;</li><li>Experience in the use of large language models and their applications is required.&nbsp;</li><li>Experience developing dashboards, visualizations, and automated reporting solutions is required.&nbsp;</li><li>Experience building scalable data processing pipelines for large healthcare datasets is preferred.&nbsp;</li><li>Familiarity with NLP or clinical text analysis is preferred.&nbsp;</li><li>Experience supporting multicenter studies or coordinating-center activities is preferred.&nbsp;</li></ul>",
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=368&siteid=5205&jobid=3776750",
+   "title": "Budget Analyst I- remote",
+   "location": "<p>Position summary</p><p>The Business Analyst I participates in monitoring and managing the hospital\u2019s operating budget. Supports the annual budget process, reviews department budgets, assists with position control reporting, and prepares financial reports and analyses.</p><p>Key responsibilities</p><ul><li><p>Assist with the development and maintenance of the annual operating budget.</p></li><li><p>Review department budgets for accuracy and compliance with established guidelines.</p></li><li><p>Support position control reporting to monitor salaries and wages.</p></li><li><p>Reconcile budget information between systems and the budget ledger.</p></li><li><p>Prepare financial reports, variance analyses, and budget projections.</p></li><li><p>Analyze financial data and trends to support Finance and department managers.</p></li><li><p>Maintain budget records, supporting documentation, and reconciliations.</p></li><li><p>Provide administrative support and customer service to the Budget Department.</p></li></ul><p>Minimum qualifications</p><p>Education: Bachelor's degree in Business or a closely related field.</p><p>Experience: No previous experience required.</p><p>Schedule: 100% remote: M-F&nbsp;</p>",
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=368&siteid=5205&jobid=3778721",
    "posted": null,
    "category": "Data",
    "source": "brassring",
    "sector": "Healthcare",
    "citizen_req": null,
    "years_req": null,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Boston Children's Hospital",
-   "title": "Healthcare Data Analyst I",
-   "location": "<p><strong>Position/ Department Summary</strong><br>The Musculoskeletal Digital Innovation and Informatics Program (<a href=\"https://www.musculoskeletal.ai/\">www.musculoskeletal.ai</a>) at the Department of Orthopedics and Sports Medicine at Boston Children\u2019s Hospital and Harvard Medical School has an immediate opening for a motivated Healthcare Data Analyst I to work with a multidisciplinary team of biomedical engineers, orthopedic surgeons, and computer and data scientists to contribute to development of data pipelines to process electronic medical records to assist with clinical care, research and operation. This opportunity is primarily focused on applied and translational data analysis with immediate impact on clinical care of patients with a range of musculoskeletal conditions, through publication of novel findings and development of computational tools used by clinicians.<br><br><strong>Key Responsibilities:&nbsp;</strong></p><ul><li>Design, develop, maintain, and optimize research databases, reporting systems, dashboards, and analytical tools supporting SPORTI research programs.&nbsp;</li><li>Collaborate with investigators, coordinators, statisticians, and administrative staff to ensure data systems and reports are accurate, interpretable, and aligned with study objectives.&nbsp;</li><li>Develop and maintain REDCap projects, data dictionaries, validation rules, database specifications, and related documentation to support standardized data management practices.&nbsp;</li><li>Perform data validation, quality assurance, discrepancy resolution, and data cleaning activities to ensure data integrity and analysis readiness.&nbsp;</li><li>Create and maintain reports, dashboards, visualizations, and study metrics related to enrollment, follow-up completion, data quality, site performance, and research outcomes.&nbsp;</li><li>Prepare, validate, and document datasets for statistical analysis, abstracts, manuscripts, grant applications, and presentations.&nbsp;</li><li>Support multicenter studies and registries by coordinating database activities, site onboarding, data harmonization, quality monitoring, discrepancy resolution, and reporting, including studies where SPORTI serves as the Data Coordinating Center.&nbsp;</li><li>Maintain large research databases and repositories, supporting database standards, key data elements, workflow documentation, and operational continuity across projects and staff transitions.&nbsp;</li><li>Develop standardized workflows, SOPs, training materials, and best practices that improve consistency, efficiency, and data quality across SPORTI programs.&nbsp;&nbsp;</li></ul><p>&nbsp;<br><strong>Minimum Qualifications&nbsp;<br>Education:&nbsp;</strong></p><ul><li>Bachelor\u2019s degree in Computer Science or a related field is required. Master\u2019s degree is preferred.&nbsp;</li></ul><strong>Experience:&nbsp;</strong><ul><li>Expertise in Python programming is required.&nbsp;</li><li>Expertise in SQL and database querying is required.&nbsp;</li><li>Experience in the use of large language models and their applications is required.&nbsp;</li><li>Experience developing dashboards, visualizations, and automated reporting solutions is required.&nbsp;</li><li>Experience building scalable data processing pipelines for large healthcare datasets is preferred.&nbsp;</li><li>Familiarity with NLP or clinical text analysis is preferred.&nbsp;</li><li>Experience supporting multicenter studies or coordinating-center activities is preferred.&nbsp;</li></ul>",
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=368&siteid=5205&jobid=3778005",
+   "title": "Financial Analyst II",
+   "location": "<strong>Position Summary:</strong><br>Assists in monitoring and controlling the Hospital\u2019s operating budget. Performs accounting and budgeting functions. Develops work plans for financial planning projects. Conducts financial, statistical and analytical studies; prepares and assists in the preparation of financial reports and statements according to prescribed guidelines. Participates in the development and maintenance of the annual budget process. Position may reside in accounting, budget, or a department\u2019s management team.<br><br><strong>Key Responsibilities:</strong><ul><li>Performs detailed analyses of various general ledgers accounts, Hospital operating budget, and selected cost centers, as assigned. Performs account reconciliations and reviews activity for accuracy, completeness, reasonableness, interpreting trends or deviations and making recommendations for corrective action.</li><li>Develop workplans for financial planning projects to include objectives, timeliness, milestones and deliverables, if requested. Maintain organized and well documented project files. Participate in multi-disciplinary workgroup meetings.</li><li>Prepares various financial transactions, reports, and analyses related to the assigned function, which may include: operating financial statement, operating budget, intercompany activity, and other sub ledger activity and schedules. Presents financial statements to the Finance Committee and other Hospital wide or departmental senior managers.</li><li>Assists management with the development of clinical general fund and service fund budgets, if assigned. Monitors budget performance and coordinates variance reporting. Prepares appropriate budget analyses to measure performance.</li><li>Develops and prepares a variety of ad-hoc reporting, financial models and analyses to senior management as requested or as deemed necessary.</li><li>Researches and analyzes financial data for internal and external clients, creates, organizes, and maintains files using database and spreadsheet programs; retrieves and organizes data into required reporting formats; collects, retrieves and organizes data to identify financial discrepancies and resolve inquiries; recommends solutions and ensures that corrections or changes are implemented properly.</li></ul><br><strong>Knowledge, Skills, and Abilities:</strong><ul><li>Analytical skills to collect information from diverse sources, apply professional principles in performing various analyses, and summarize the information and data in order to solve problems or design relatively complex systems and programs that cross department/divisional lines.</li><li>Ability to communicate effectively both orally and in writing and provide empathy in difficult interpersonal situations.</li><li>Proficiency with MS Office applications, in particular Excel and Access.</li></ul><br><strong>Minimum Qualifications<br>Education:</strong><ul><li>Bachelor's Degree in Accounting or a closely related field of study.</li></ul><br><strong>Experience:</strong><ul><li>Two years of related experience.</li></ul>",
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=368&siteid=5205&jobid=3768816",
    "posted": null,
    "category": "Data",
    "source": "brassring",
    "sector": "Healthcare",
    "citizen_req": null,
    "years_req": null,
-   "first_seen": "2026-12-19"
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Boston Children's Hospital",
@@ -10279,19 +10628,6 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-18"
-  },
-  {
-   "org": "Boston Children's Hospital",
-   "title": "AI Engineer - AIT",
-   "location": "<table><tbody><tr><td><p><b>Position Summary</b></p><p>The AI Engineer designs, develops, deploys, and supports AI-driven solutions for anesthesia and perioperative medicine. Working with anesthesiologists, clinicians, researchers, engineers, and IT professionals, this role applies large language models (LLMs), agentic AI,&nbsp;machine learning (ML),&nbsp;and advanced analytics to clinical and operational data.</p><p>The position focuses on building predictive, generative, and intelligent AI systems that enhance clinical decision-making, automate documentation, improve perioperative workflows, and support research and operational excellence. Responsibilities include model development, deployment, monitoring, governance, and integration within secure healthcare environments.</p><p><b>Key Responsibilities</b></p><ul type=\"disc\"><li>Develop AI solutions using LLMs, NLP,&nbsp;ML,&nbsp;retrieval-augmented generation (RAG), and agentic AI architectures.</li><li>Design and implement predictive and generative models for anesthesia risk assessment, operating room forecasting, perioperative decision support, documentation automation, and complication prediction.</li><li>Build AI agents that interact with clinical data sources, APIs, and knowledge systems to support clinical and operational workflows.</li><li>Integrate and prepare data from EHRs, anesthesia systems, surgical scheduling platforms, and physiologic monitoring systems.</li><li>Develop and maintain production AI workflows, including model training, validation, deployment, monitoring, and lifecycle management using MLOps practices.</li><li>Implement AI governance processes, including performance monitoring, bias detection, drift management, explainability, and regulatory compliance.</li><li>Develop APIs, data pipelines, dashboards, visualizations, and reporting solutions to support clinicians and operational leaders.</li><li>Collaborate with interdisciplinary teams to identify opportunities for AI-driven improvements in patient outcomes, workflow efficiency, and operational performance.</li><li>Support AI research, innovation initiatives, publications, and clinical analytics programs.</li></ul><p><b>Minimum Qualifications</b></p><p><b>Education</b></p><ul type=\"disc\"><li>Master's degree in Computer Science, Engineering, Artificial Intelligence, Biomedical Informatics, or a related field, or equivalent experience.</li></ul><p><b>Experience</b></p><ul type=\"disc\"><li>2-3 years of related experience in AI, machine learning, data science, or healthcare analytics.</li></ul><p><b>Technical Skills</b></p><ul type=\"disc\"><li>Strong knowledge of machine learning, deep learning, statistical modeling, and AI solution development.</li><li>Experience with LLMs, generative AI platforms, agentic AI systems, NLP, and RAG architectures.</li><li>Proficiency in Python and ML frameworks such as PyTorch, TensorFlow, or Scikit-learn.</li><li>Experience with SQL, cloud technologies (AWS, Azure, or GCP), APIs, data pipelines, and model deployment.</li><li>Familiarity with MLOps, containerization technologies (Docker, Kubernetes), model monitoring, and lifecycle management.</li></ul><p><b>Healthcare &amp; Clinical Informatics</b></p><ul type=\"disc\"><li>Experience working with healthcare data and analytics preferred.</li><li>Familiarity with EHR systems (e.g., Epic), healthcare data standards (FHIR, HL7), and clinical terminology systems (ICD, SNOMED, CPT).</li><li>Understanding of perioperative workflows, anesthesia documentation, and clinical decision support is highly desirable.</li><li>Knowledge of HIPAA-compliant environments, AI governance, model validation, bias detection, fairness, and explainability.</li></ul><p><b>Collaboration &amp; Communication</b></p><ul type=\"disc\"><li>Ability to work effectively with clinicians, researchers, engineers, and operational leaders.</li><li>Ability to translate clinical needs into technical solutions and communicate complex findings to technical and non-technical audiences.</li></ul><p><b>Preferred</b></p><ul type=\"disc\"><li>Experience designing AI agents and workflow automation solutions.</li><li>Experience generating, evaluating, and validating AI-assisted clinical documentation and summaries</li></ul></td></tr></tbody></table>",
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=368&siteid=5205&jobid=3776901",
-   "posted": null,
-   "category": "AI",
-   "source": "brassring",
-   "sector": "Healthcare",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-17"
   },
   {
    "org": "Boston Children's Hospital",
@@ -10883,19 +11219,19 @@
    "first_seen": "2026-11-06"
   },
   {
-   "org": "KTH Royal Institute of Technology",
-   "title": "Doctoral student in probabilistic machine learning for fluid mechanics",
+   "org": "Karolinska Institutet",
+   "title": "Statistician to Centre for Pharmacoepidemiology (CPE)",
    "location": "Stockholm, Sweden",
-   "url": "https://kth.varbi.com/en/what:job/jobID:982870/",
+   "url": "https://ki.varbi.com/en/what:job/jobID:1005698/",
    "posted": null,
-   "category": "AI",
+   "category": "IT",
    "source": "varbi",
-   "deadline": "2026-12-21",
+   "deadline": "2027-01-15",
    "abroad": "Sweden",
    "sector": "Academia & Research",
    "citizen_req": null,
    "years_req": null,
-   "first_seen": "2026-11-06"
+   "first_seen": "2026-12-22"
   },
   {
    "org": "Karolinska Institutet",
@@ -10956,21 +11292,6 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-07"
-  },
-  {
-   "org": "Karolinska Institutet",
-   "title": "Full-stack utvecklare inom AI och LLM f\u00f6r kvalitativ forskning (6 m\u00e5nader)",
-   "location": "Stockholm, Sweden",
-   "url": "https://ki.varbi.com/en/what:job/jobID:996375/",
-   "posted": null,
-   "category": "AI",
-   "source": "varbi",
-   "deadline": "2026-12-21",
-   "abroad": "Sweden",
-   "sector": "Academia & Research",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-11-30"
   },
   {
    "org": "Uppsala University",
@@ -11256,21 +11577,6 @@
    "citizen_req": null,
    "years_req": null,
    "first_seen": "2026-12-11"
-  },
-  {
-   "org": "Lund University",
-   "title": "Research Engineer to The Department of Electrical and Information Technology",
-   "location": "Lund, Sweden",
-   "url": "https://lu.varbi.com/en/what:job/jobID:994267/",
-   "posted": null,
-   "category": "Software",
-   "source": "varbi",
-   "deadline": "2026-12-21",
-   "abroad": "Sweden",
-   "sector": "Academia & Research",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-11-30"
   },
   {
    "org": "AcademicTransfer (NL universities)",
