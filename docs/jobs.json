@@ -1,15 +1,15 @@
 {
- "new_today": 18,
- "updated": "2026-12-26T14:32:29+00:00",
- "count": 746,
+ "new_today": 2,
+ "updated": "2026-12-27T14:52:38+00:00",
+ "count": 744,
  "errors": [
   {
    "org": "AARP",
-   "error": "HTTPSConnectionPool(host='careers.aarp.org', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.aarp.org', port=443) at 0x7f7f169c8380>, 'Connection to careers.aarp.org timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='careers.aarp.org', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.aarp.org', port=443) at 0x7f394a8cc860>, 'Connection to careers.aarp.org timed out. (connect timeout=30)'))"
   },
   {
    "org": "InnovAge (PACE)",
-   "error": "HTTPSConnectionPool(host='careers.innovage.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.innovage.com', port=443) at 0x7f7f147f4bf0>, 'Connection to careers.innovage.com timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='careers.innovage.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.innovage.com', port=443) at 0x7f394a8cd0a0>, 'Connection to careers.innovage.com timed out. (connect timeout=30)'))"
   },
   {
    "org": "VNS Health",
@@ -32,8 +32,28 @@
    "error": "429 Client Error: Too Many Requests for url: https://cityblockhealth.wd1.myworkdayjobs.com/wday/cxs/cityblockhealth/CityblockExternalCareerSite/jobs"
   },
   {
+   "org": "AgeSpan",
+   "error": "503 Server Error: Service Unavailable for url: https://agespan.applicantpro.com/jobs/"
+  },
+  {
+   "org": "Boston Senior Home Care",
+   "error": "503 Server Error: Service Unavailable for url: https://bshcinfo.applicantpro.com/jobs/"
+  },
+  {
+   "org": "Greater Springfield Senior Services",
+   "error": "503 Server Error: Service Unavailable for url: https://gsssi.applicantpro.com/jobs/"
+  },
+  {
+   "org": "Mystic Valley Aging Services",
+   "error": "503 Server Error: Service Unavailable for url: https://mves.applicantpro.com/jobs/"
+  },
+  {
+   "org": "Old Colony Elder Services",
+   "error": "503 Server Error: Service Unavailable for url: https://ocesma.isolvedhire.com/jobs/"
+  },
+  {
    "org": "Greater Lynn Senior Services",
-   "error": "'NoneType' object has no attribute 'group'"
+   "error": "503 Server Error: Service Unavailable for url: https://glss.applicantpool.com/jobs/"
   },
   {
    "org": "Ethos",
@@ -65,7 +85,7 @@
   },
   {
    "org": "Brightview Senior Living",
-   "error": "HTTPSConnectionPool(host='careers.brightviewseniorliving.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.brightviewseniorliving.com', port=443) at 0x7f7f14829190>, 'Connection to careers.brightviewseniorliving.com timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='careers.brightviewseniorliving.com', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.brightviewseniorliving.com', port=443) at 0x7f394872bec0>, 'Connection to careers.brightviewseniorliving.com timed out. (connect timeout=30)'))"
   },
   {
    "org": "Council on Aging of Southwestern Ohio (AAA)",
@@ -121,7 +141,7 @@
   },
   {
    "org": "Tufts University",
-   "error": "HTTPSConnectionPool(host='jobs.tufts.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.tufts.edu', port=443) at 0x7f7f148d3440>, 'Connection to jobs.tufts.edu timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='jobs.tufts.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.tufts.edu', port=443) at 0x7f39487809e0>, 'Connection to jobs.tufts.edu timed out. (connect timeout=30)'))"
   },
   {
    "org": "Whitehead Institute",
@@ -145,7 +165,7 @@
   },
   {
    "org": "UMass Chan Medical School",
-   "error": "HTTPSConnectionPool(host='talent.umassmed.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='talent.umassmed.edu', port=443) at 0x7f7f14767d10>, 'Connection to talent.umassmed.edu timed out. (connect timeout=30)'))"
+   "error": "HTTPSConnectionPool(host='talent.umassmed.edu', port=443): Max retries exceeded with url: /api/jobs?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='talent.umassmed.edu', port=443) at 0x7f394875ab70>, 'Connection to talent.umassmed.edu timed out. (connect timeout=30)'))"
   },
   {
    "org": "Mass General Brigham",
@@ -200,7 +220,7 @@
   "Honor / Home Instead": {
    "n": 6,
    "total": 14,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
@@ -210,7 +230,7 @@
   "Wellthy": {
    "n": 1,
    "total": 14,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
@@ -220,7 +240,7 @@
   "AlayaCare": {
    "n": 13,
    "total": 24,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 28,
    "fail_days": 0,
    "empty_days": 0,
@@ -230,7 +250,7 @@
   "PointClickCare": {
    "n": 43,
    "total": 73,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 87,
    "fail_days": 0,
    "empty_days": 0,
@@ -240,7 +260,7 @@
   "HHAeXchange": {
    "n": 10,
    "total": 27,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 31,
    "fail_days": 0,
    "empty_days": 0,
@@ -250,7 +270,7 @@
   "August Health": {
    "n": 2,
    "total": 4,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 6,
    "fail_days": 0,
    "empty_days": 0,
@@ -262,7 +282,7 @@
    "total": null,
    "last_hit": "2026-11-30",
    "max_total": 72,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 16,
    "alert": true
@@ -272,7 +292,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 150,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -282,7 +302,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 150,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -292,7 +312,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 42,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -302,7 +322,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 78,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -312,7 +332,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 250,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -322,7 +342,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 39,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -334,7 +354,7 @@
    "max_total": 29,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 45,
+   "zero_days": 46,
    "alert": false
   },
   "NCOA (National Council on Aging)": {
@@ -344,7 +364,7 @@
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "SCES (Somerville-Cambridge Elder Services)": {
@@ -354,7 +374,7 @@
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 3,
+   "zero_days": 4,
    "alert": false
   },
   "Aging Services of North Central MA": {
@@ -364,7 +384,7 @@
    "max_total": 3,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Central Boston Elder Services": {
@@ -374,7 +394,7 @@
    "max_total": 9,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Elder Services of Cape Cod & the Islands": {
@@ -384,7 +404,7 @@
    "max_total": 4,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "LifePath": {
@@ -394,7 +414,7 @@
    "max_total": 14,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Bristol Aging & Wellness": {
@@ -404,55 +424,55 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "AgeSpan": {
-   "n": 0,
-   "total": 10,
+   "n": null,
+   "total": null,
    "last_hit": "2026-11-19",
    "max_total": 17,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 0,
    "zero_days": 36,
    "alert": false
   },
   "Boston Senior Home Care": {
-   "n": 1,
-   "total": 9,
+   "n": null,
+   "total": null,
    "last_hit": "2026-12-26",
    "max_total": 10,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 0,
    "zero_days": 0,
    "alert": false
   },
   "Greater Springfield Senior Services": {
-   "n": 0,
-   "total": 9,
+   "n": null,
+   "total": null,
    "last_hit": null,
    "max_total": 14,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 0,
    "zero_days": 62,
    "alert": false
   },
   "Mystic Valley Aging Services": {
-   "n": 0,
-   "total": 0,
+   "n": null,
+   "total": null,
    "last_hit": null,
    "max_total": 3,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 4,
    "zero_days": 62,
    "alert": false
   },
   "Old Colony Elder Services": {
-   "n": 0,
-   "total": 24,
+   "n": null,
+   "total": null,
    "last_hit": null,
    "max_total": 32,
-   "fail_days": 0,
+   "fail_days": 1,
    "empty_days": 0,
    "zero_days": 61,
    "alert": false
@@ -462,7 +482,7 @@
    "total": null,
    "last_hit": null,
    "max_total": 13,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 53,
    "alert": true
@@ -470,7 +490,7 @@
   "Springwell": {
    "n": 1,
    "total": 8,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
@@ -484,7 +504,7 @@
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Tri-Valley Inc.": {
@@ -494,7 +514,7 @@
    "max_total": 13,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 9,
+   "zero_days": 10,
    "alert": false
   },
   "Coastline Elderly Services": {
@@ -504,7 +524,7 @@
    "max_total": 2,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 15,
+   "zero_days": 16,
    "alert": false
   },
   "HESSCO Elder Services": {
@@ -514,7 +534,7 @@
    "max_total": 10,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 51,
+   "zero_days": 52,
    "alert": false
   },
   "Highland Valley Elder Services": {
@@ -524,7 +544,7 @@
    "max_total": 1,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 32,
+   "zero_days": 33,
    "alert": false
   },
   "SeniorCare Inc.": {
@@ -534,7 +554,7 @@
    "max_total": 5,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Elder Services of Worcester Area": {
@@ -544,7 +564,7 @@
    "max_total": 12,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Ethos": {
@@ -552,7 +572,7 @@
    "total": null,
    "last_hit": null,
    "max_total": 1,
-   "fail_days": 36,
+   "fail_days": 37,
    "empty_days": 0,
    "zero_days": 26,
    "alert": true
@@ -562,7 +582,7 @@
    "total": null,
    "last_hit": null,
    "max_total": 4,
-   "fail_days": 1,
+   "fail_days": 2,
    "empty_days": 8,
    "zero_days": 10,
    "alert": false
@@ -572,7 +592,7 @@
    "total": null,
    "last_hit": null,
    "max_total": 7,
-   "fail_days": 1,
+   "fail_days": 2,
    "empty_days": 0,
    "zero_days": 10,
    "alert": false
@@ -582,7 +602,7 @@
    "total": null,
    "last_hit": "2026-12-16",
    "max_total": 147,
-   "fail_days": 10,
+   "fail_days": 11,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -594,7 +614,7 @@
    "max_total": 12,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 24,
+   "zero_days": 25,
    "alert": false
   },
   "Rogerson Communities": {
@@ -604,7 +624,7 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Upham's Elder Service Plan (PACE)": {
@@ -614,7 +634,7 @@
    "max_total": 25,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Sherrill House": {
@@ -624,7 +644,7 @@
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Harbor Health (Elder Service Plan)": {
@@ -634,7 +654,7 @@
    "max_total": 50,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Fallon Health (Summit ElderCare PACE)": {
@@ -642,7 +662,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 52,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -652,7 +672,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 35,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -662,7 +682,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 140,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -670,7 +690,7 @@
   "Volunteers of America Massachusetts": {
    "n": 1,
    "total": 24,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 26,
    "fail_days": 0,
    "empty_days": 0,
@@ -682,7 +702,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 150,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -694,13 +714,13 @@
    "max_total": 252,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 4,
+   "zero_days": 5,
    "alert": false
   },
   "Commonwealth of Massachusetts (MassCareers)": {
    "n": 84,
    "total": 730,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 833,
    "fail_days": 0,
    "empty_days": 0,
@@ -710,7 +730,7 @@
   "City of Boston": {
    "n": 8,
    "total": 66,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 95,
    "fail_days": 0,
    "empty_days": 0,
@@ -720,7 +740,7 @@
   "NYC Department for the Aging": {
    "n": 6,
    "total": 18,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 22,
    "fail_days": 0,
    "empty_days": 0,
@@ -730,7 +750,7 @@
   "Atlanta Regional Commission": {
    "n": 1,
    "total": 6,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
@@ -744,13 +764,13 @@
    "max_total": 422,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 51,
+   "zero_days": 52,
    "alert": false
   },
   "Alzheimer's Association": {
    "n": 1,
-   "total": 64,
-   "last_hit": "2026-12-26",
+   "total": 63,
+   "last_hit": "2026-12-27",
    "max_total": 73,
    "fail_days": 0,
    "empty_days": 0,
@@ -763,8 +783,8 @@
    "last_hit": null,
    "max_total": 1,
    "fail_days": 0,
-   "empty_days": 52,
-   "zero_days": 62,
+   "empty_days": 53,
+   "zero_days": 63,
    "alert": false
   },
   "Council on Aging of Southwestern Ohio (AAA)": {
@@ -772,25 +792,25 @@
    "total": null,
    "last_hit": "2026-12-03",
    "max_total": 7,
-   "fail_days": 2,
+   "fail_days": 3,
    "empty_days": 0,
    "zero_days": 18,
-   "alert": false
+   "alert": true
   },
   "Detroit Area Agency on Aging": {
    "n": null,
    "total": null,
    "last_hit": "2026-12-24",
    "max_total": 6,
-   "fail_days": 2,
+   "fail_days": 3,
    "empty_days": 0,
    "zero_days": 0,
-   "alert": false
+   "alert": true
   },
   "Philadelphia Corporation for Aging (AAA)": {
    "n": 1,
    "total": 7,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
@@ -804,7 +824,7 @@
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 61,
+   "zero_days": 62,
    "alert": false
   },
   "Direction Home Akron Canton (AAA)": {
@@ -814,7 +834,7 @@
    "max_total": 10,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Homage Senior Services (AAA, Snohomish County)": {
@@ -824,7 +844,7 @@
    "max_total": 5,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "USAging job board (AAAs nationwide)": {
@@ -834,7 +854,7 @@
    "max_total": 9,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 61,
+   "zero_days": 62,
    "alert": false
   },
   "ADvancing States job board (aging & disability)": {
@@ -844,13 +864,13 @@
    "max_total": 7,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 60,
+   "zero_days": 61,
    "alert": false
   },
   "Mather": {
    "n": 2,
    "total": 55,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 55,
    "fail_days": 0,
    "empty_days": 0,
@@ -859,8 +879,8 @@
   },
   "Brookdale Senior Living": {
    "n": 2,
-   "total": 1947,
-   "last_hit": "2026-12-26",
+   "total": 1948,
+   "last_hit": "2026-12-27",
    "max_total": 2034,
    "fail_days": 0,
    "empty_days": 0,
@@ -874,7 +894,7 @@
    "max_total": 40,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Help at Home": {
@@ -882,7 +902,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 49,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -890,7 +910,7 @@
   "SCAN Health Plan": {
    "n": 19,
    "total": 92,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 103,
    "fail_days": 0,
    "empty_days": 0,
@@ -900,7 +920,7 @@
   "Alignment Health": {
    "n": 12,
    "total": 51,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 61,
    "fail_days": 0,
    "empty_days": 0,
@@ -910,7 +930,7 @@
   "Clover Health": {
    "n": 15,
    "total": 50,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 60,
    "fail_days": 0,
    "empty_days": 0,
@@ -920,7 +940,7 @@
   "Humana / CenterWell": {
    "n": 81,
    "total": 96,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 106,
    "fail_days": 0,
    "empty_days": 0,
@@ -932,7 +952,7 @@
    "total": null,
    "last_hit": "2026-12-03",
    "max_total": 10,
-   "fail_days": 23,
+   "fail_days": 24,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -942,7 +962,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 1080,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -950,7 +970,7 @@
   "Aledade": {
    "n": 44,
    "total": 87,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 87,
    "fail_days": 0,
    "empty_days": 0,
@@ -963,14 +983,14 @@
    "last_hit": null,
    "max_total": 2,
    "fail_days": 0,
-   "empty_days": 4,
-   "zero_days": 62,
+   "empty_days": 5,
+   "zero_days": 63,
    "alert": false
   },
   "Arine": {
    "n": 4,
    "total": 9,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 14,
    "fail_days": 0,
    "empty_days": 0,
@@ -984,13 +1004,13 @@
    "max_total": 1,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 62,
+   "zero_days": 63,
    "alert": false
   },
   "Sunrise Senior Living": {
    "n": 4,
    "total": 542,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 598,
    "fail_days": 0,
    "empty_days": 0,
@@ -1002,7 +1022,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 230,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1012,7 +1032,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 40,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1022,7 +1042,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 29,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1030,7 +1050,7 @@
   "Planned Parenthood Federation": {
    "n": 7,
    "total": 28,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 29,
    "fail_days": 0,
    "empty_days": 0,
@@ -1044,13 +1064,13 @@
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 19,
+   "zero_days": 20,
    "alert": false
   },
   "ACLU": {
    "n": 3,
    "total": 16,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 20,
    "fail_days": 0,
    "empty_days": 0,
@@ -1060,7 +1080,7 @@
   "Code for America": {
    "n": 3,
    "total": 7,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 11,
    "fail_days": 0,
    "empty_days": 0,
@@ -1068,9 +1088,9 @@
    "alert": false
   },
   "Nava PBC": {
-   "n": 8,
-   "total": 21,
-   "last_hit": "2026-12-26",
+   "n": 7,
+   "total": 20,
+   "last_hit": "2026-12-27",
    "max_total": 23,
    "fail_days": 0,
    "empty_days": 0,
@@ -1080,7 +1100,7 @@
   "ABCD Boston": {
    "n": 2,
    "total": 72,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 77,
    "fail_days": 0,
    "empty_days": 0,
@@ -1090,7 +1110,7 @@
   "Year Up United": {
    "n": 5,
    "total": 19,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 21,
    "fail_days": 0,
    "empty_days": 0,
@@ -1100,7 +1120,7 @@
   "American Institutes for Research": {
    "n": 4,
    "total": 27,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 28,
    "fail_days": 0,
    "empty_days": 0,
@@ -1112,7 +1132,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 395,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1122,7 +1142,7 @@
    "total": null,
    "last_hit": "2026-12-13",
    "max_total": 6,
-   "fail_days": 13,
+   "fail_days": 14,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1132,7 +1152,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 23,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1142,7 +1162,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 362,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1152,7 +1172,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 57,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1162,7 +1182,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 128,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1170,7 +1190,7 @@
   "Harvard University": {
    "n": 69,
    "total": 369,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 384,
    "fail_days": 0,
    "empty_days": 0,
@@ -1180,7 +1200,7 @@
   "MIT": {
    "n": 74,
    "total": 326,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 326,
    "fail_days": 0,
    "empty_days": 0,
@@ -1190,7 +1210,7 @@
   "Boston University": {
    "n": 34,
    "total": 197,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 221,
    "fail_days": 0,
    "empty_days": 0,
@@ -1200,7 +1220,7 @@
   "Broad Institute": {
    "n": 8,
    "total": 33,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 37,
    "fail_days": 0,
    "empty_days": 0,
@@ -1212,7 +1232,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 6,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1220,7 +1240,7 @@
   "UMass Amherst": {
    "n": 26,
    "total": 156,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 168,
    "fail_days": 0,
    "empty_days": 0,
@@ -1232,7 +1252,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 61,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1242,7 +1262,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 86,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1252,7 +1272,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 257,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1262,7 +1282,7 @@
    "total": null,
    "last_hit": "2026-12-22",
    "max_total": 77,
-   "fail_days": 4,
+   "fail_days": 5,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1270,7 +1290,7 @@
   "ADA Forsyth Institute": {
    "n": 1,
    "total": 8,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 8,
    "fail_days": 0,
    "empty_days": 0,
@@ -1282,7 +1302,7 @@
    "total": null,
    "last_hit": "2026-12-17",
    "max_total": 134,
-   "fail_days": 9,
+   "fail_days": 10,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1292,7 +1312,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 1018,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1302,7 +1322,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 917,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1312,7 +1332,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 333,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1322,15 +1342,15 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 410,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "Boston Children's Hospital": {
    "n": 22,
-   "total": 270,
-   "last_hit": "2026-12-26",
+   "total": 269,
+   "last_hit": "2026-12-27",
    "max_total": 303,
    "fail_days": 0,
    "empty_days": 0,
@@ -1342,7 +1362,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 444,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1352,7 +1372,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 363,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1362,7 +1382,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 72,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1372,7 +1392,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 52,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1382,7 +1402,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 100,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1392,15 +1412,15 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 22,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
   },
   "Wolt": {
    "n": 2,
-   "total": 190,
-   "last_hit": "2026-12-26",
+   "total": 187,
+   "last_hit": "2026-12-27",
    "max_total": 208,
    "fail_days": 0,
    "empty_days": 0,
@@ -1410,7 +1430,7 @@
   "Supercell": {
    "n": 3,
    "total": 32,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 39,
    "fail_days": 0,
    "empty_days": 0,
@@ -1420,7 +1440,7 @@
   "Smartly.io": {
    "n": 5,
    "total": 64,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 75,
    "fail_days": 0,
    "empty_days": 0,
@@ -1434,13 +1454,13 @@
    "max_total": 107,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 4,
+   "zero_days": 5,
    "alert": false
   },
   "Adyen": {
    "n": 6,
    "total": 193,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 257,
    "fail_days": 0,
    "empty_days": 0,
@@ -1450,7 +1470,7 @@
   "Mollie": {
    "n": 1,
    "total": 38,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 54,
    "fail_days": 0,
    "empty_days": 0,
@@ -1462,7 +1482,7 @@
    "total": null,
    "last_hit": "2026-11-06",
    "max_total": 72,
-   "fail_days": 24,
+   "fail_days": 25,
    "empty_days": 25,
    "zero_days": 25,
    "alert": true
@@ -1470,7 +1490,7 @@
   "N26": {
    "n": 2,
    "total": 17,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 38,
    "fail_days": 0,
    "empty_days": 0,
@@ -1484,13 +1504,13 @@
    "max_total": 394,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 17,
+   "zero_days": 18,
    "alert": false
   },
   "Celonis": {
    "n": 15,
-   "total": 249,
-   "last_hit": "2026-12-26",
+   "total": 255,
+   "last_hit": "2026-12-27",
    "max_total": 274,
    "fail_days": 0,
    "empty_days": 0,
@@ -1500,7 +1520,7 @@
   "Intercom": {
    "n": 12,
    "total": 168,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 169,
    "fail_days": 0,
    "empty_days": 0,
@@ -1510,7 +1530,7 @@
   "Stripe": {
    "n": 8,
    "total": 721,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 795,
    "fail_days": 0,
    "empty_days": 0,
@@ -1523,14 +1543,14 @@
    "last_hit": "2026-12-08",
    "max_total": 110,
    "fail_days": 0,
-   "empty_days": 18,
-   "zero_days": 18,
+   "empty_days": 19,
+   "zero_days": 19,
    "alert": true
   },
   "Delivery Hero": {
    "n": 6,
    "total": 500,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 500,
    "fail_days": 0,
    "empty_days": 0,
@@ -1540,7 +1560,7 @@
   "Workhuman": {
    "n": 3,
    "total": 16,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 16,
    "fail_days": 0,
    "empty_days": 0,
@@ -1552,7 +1572,7 @@
    "total": null,
    "last_hit": "2026-11-15",
    "max_total": 26,
-   "fail_days": 40,
+   "fail_days": 41,
    "empty_days": 0,
    "zero_days": 0,
    "alert": true
@@ -1560,7 +1580,7 @@
   "University of Helsinki": {
    "n": 1,
    "total": 18,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 24,
    "fail_days": 0,
    "empty_days": 0,
@@ -1570,7 +1590,7 @@
   "Tampere University": {
    "n": 2,
    "total": 11,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
@@ -1584,13 +1604,13 @@
    "max_total": 17,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 64,
+   "zero_days": 65,
    "alert": false
   },
   "KTH Royal Institute of Technology": {
    "n": 17,
    "total": 100,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 121,
    "fail_days": 0,
    "empty_days": 0,
@@ -1600,7 +1620,7 @@
   "Karolinska Institutet": {
    "n": 6,
    "total": 86,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 93,
    "fail_days": 0,
    "empty_days": 0,
@@ -1610,7 +1630,7 @@
   "Uppsala University": {
    "n": 8,
    "total": 133,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 143,
    "fail_days": 0,
    "empty_days": 0,
@@ -1620,7 +1640,7 @@
   "Stockholm University": {
    "n": 3,
    "total": 37,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 37,
    "fail_days": 0,
    "empty_days": 0,
@@ -1630,7 +1650,7 @@
   "Lund University": {
    "n": 6,
    "total": 127,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 151,
    "fail_days": 0,
    "empty_days": 0,
@@ -1640,7 +1660,7 @@
   "AcademicTransfer (NL universities)": {
    "n": 4,
    "total": 20,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 20,
    "fail_days": 0,
    "empty_days": 0,
@@ -1650,7 +1670,7 @@
   "Max Planck Society": {
    "n": 5,
    "total": 30,
-   "last_hit": "2026-12-26",
+   "last_hit": "2026-12-27",
    "max_total": 30,
    "fail_days": 0,
    "empty_days": 0,
@@ -1664,7 +1684,7 @@
    "max_total": 10,
    "fail_days": 0,
    "empty_days": 0,
-   "zero_days": 11,
+   "zero_days": 12,
    "alert": false
   }
  },
@@ -2637,6 +2657,34 @@
    "first_seen": "2026-10-26"
   },
   {
+   "org": "Celonis",
+   "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+   "location": "Remote, Germany, Berlin",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8243584003?gh_jid=8243584003",
+   "posted": "2026-12-27",
+   "category": "AI",
+   "source": "greenhouse",
+   "abroad": "Germany",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "org": "Celonis",
+   "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8243583003?gh_jid=8243583003",
+   "posted": "2026-12-27",
+   "category": "AI",
+   "source": "greenhouse",
+   "abroad": "Germany",
+   "sector": "Tech / Software",
+   "citizen_req": false,
+   "years_req": 5,
+   "first_seen": "2026-12-27"
+  },
+  {
    "org": "MA state: MassAbility",
    "title": "Bi-Lingual Vocational and Career Counselor - Roxbury",
    "location": "Roxbury, MA",
@@ -2677,11 +2725,11 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Senior Full Stack Engineer - NBA",
+   "title": "Lead AI Engineer - NBA",
    "location": "Remote, Nationwide, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-426819",
+   "url": "https://careers.humana.com/us/en/job/R-435106",
    "posted": "2026-12-24",
-   "category": "Software",
+   "category": "AI",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
@@ -2690,11 +2738,11 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Lead AI Engineer - NBA",
+   "title": "Senior Full Stack Engineer - NBA",
    "location": "Remote, Nationwide, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-435106",
+   "url": "https://careers.humana.com/us/en/job/R-426819",
    "posted": "2026-12-24",
-   "category": "AI",
+   "category": "Software",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
@@ -3127,8 +3175,8 @@
    "category": "Software",
    "source": "workday",
    "sector": "Nonprofit & Civic",
-   "citizen_req": null,
-   "years_req": null,
+   "citizen_req": false,
+   "years_req": 5,
    "first_seen": "2026-12-26"
   },
   {
@@ -3588,19 +3636,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "org": "Nava PBC",
-   "title": "Software Engineer (AWS Connect)",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/navapbc/jobs/4562240009",
-   "posted": "2026-12-21",
-   "category": "Software",
-   "source": "greenhouse",
-   "sector": "Nonprofit & Civic",
-   "citizen_req": true,
-   "years_req": 5,
-   "first_seen": "2026-12-22"
-  },
-  {
    "org": "Harvard University",
    "title": "Bioinformatics Analyst & Trainer",
    "location": "Boston, US",
@@ -3670,20 +3705,6 @@
    "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
    "location": "Remote, Germany, Berlin",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003",
-   "posted": "2026-12-21",
-   "category": "AI",
-   "source": "greenhouse",
-   "abroad": "Germany",
-   "sector": "Tech / Software",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-22"
-  },
-  {
-   "org": "Celonis",
-   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
-   "location": "Remote, Germany, Berlin",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003",
    "posted": "2026-12-21",
    "category": "AI",
    "source": "greenhouse",
@@ -4009,16 +4030,16 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "Lead Cloud FinOps Engineer",
+   "title": "xDLC Lead Technology Professional",
    "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-438502",
+   "url": "https://careers.humana.com/us/en/job/R-440767",
    "posted": "2026-12-17",
-   "category": "Software",
+   "category": "IT",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
    "years_req": null,
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-17"
   },
   {
    "org": "Humana / CenterWell",
@@ -4035,16 +4056,16 @@
   },
   {
    "org": "Humana / CenterWell",
-   "title": "xDLC Lead Technology Professional",
+   "title": "Lead Cloud FinOps Engineer",
    "location": "Louisville, Kentucky, United States of America",
-   "url": "https://careers.humana.com/us/en/job/R-440767",
+   "url": "https://careers.humana.com/us/en/job/R-438502",
    "posted": "2026-12-17",
-   "category": "IT",
+   "category": "Software",
    "source": "phenom",
    "sector": "Healthcare",
    "citizen_req": false,
    "years_req": null,
-   "first_seen": "2026-12-17"
+   "first_seen": "2026-12-18"
   },
   {
    "org": "Humana / CenterWell",
@@ -4348,19 +4369,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "org": "Boston Senior Home Care",
-   "title": "Per Diem Applications Developer and Technical Support",
-   "location": "Boston, MA, United States, 02111",
-   "url": "https://bshcinfo.applicantpro.com/jobs/4306396",
-   "posted": "2026-12-14",
-   "category": "Software",
-   "source": "applicantpro",
-   "sector": "Aging Services",
-   "citizen_req": null,
-   "years_req": null,
-   "first_seen": "2026-12-15"
-  },
-  {
    "org": "MA state: E.O. Health & Human Services",
    "title": "Payroll Analyst",
    "location": "Boston, MA",
@@ -4590,8 +4598,8 @@
    "category": "IT",
    "source": "workday",
    "sector": "Nonprofit & Civic",
-   "citizen_req": false,
-   "years_req": 5,
+   "citizen_req": null,
+   "years_req": null,
    "first_seen": "2026-12-26"
   },
   {
@@ -5283,20 +5291,6 @@
    "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
    "location": "Munich, Germany",
    "url": "https://job-boards.greenhouse.io/celonis/jobs/8228357003?gh_jid=8228357003",
-   "posted": "2026-12-08",
-   "category": "AI",
-   "source": "greenhouse",
-   "abroad": "Germany",
-   "sector": "Tech / Software",
-   "citizen_req": false,
-   "years_req": 5,
-   "first_seen": "2026-12-08"
-  },
-  {
-   "org": "Celonis",
-   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8228360003?gh_jid=8228360003",
    "posted": "2026-12-08",
    "category": "AI",
    "source": "greenhouse",
@@ -6020,7 +6014,7 @@
    "title": "Health Plan Data Scientist",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Health-Plan-Data-Scientist_JR3242",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Aging Services",
@@ -6033,7 +6027,7 @@
    "title": "Senior Manager, Pharmacy Analytics",
    "location": "Remote, US",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Remote-US/Senior-Manager--Data-Analytics_JR3358",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Aging Services",
@@ -6046,7 +6040,7 @@
    "title": "Principal Software Engineer & Architect",
    "location": "Remote, US",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Remote-US/AI---Cloud-Architect_JR2018",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6059,7 +6053,7 @@
    "title": "AI Engineering Manager",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/AI-Engineering-Manager_JR3167",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "AI",
    "source": "workday",
    "sector": "Aging Services",
@@ -6072,7 +6066,7 @@
    "title": "Configuration Analyst II",
    "location": "2 Locations",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-CA/Configuration-Analyst-II_JR3382",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Aging Services",
@@ -6085,7 +6079,7 @@
    "title": "Senior Staff Solution Engineer",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Staff-Solution-Engineer_JR3872",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6098,7 +6092,7 @@
    "title": "Senior Manager, Platform Engineering",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Manager--Platform-Engineering_JR3626-1",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6111,7 +6105,7 @@
    "title": "Sr Software Engineer, CRM",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Sr-Software-Engineer--CRM_JR2334",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6124,7 +6118,7 @@
    "title": "Senior Staff Software Engineer",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Staff-Software-Engineer_JR3124",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6137,7 +6131,7 @@
    "title": "Staff Software Engineer, Power Automation",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Staff-Software-Engineer--Power-Automation_JR3048",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6150,7 +6144,7 @@
    "title": "Technology Product Manager",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Technology-Product-Manager_JR3039",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "IT",
    "source": "workday",
    "sector": "Aging Services",
@@ -6163,7 +6157,7 @@
    "title": "Senior Staff Software Engineer",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Senior-Staff-Software-Engineer_JR3733",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6176,7 +6170,7 @@
    "title": "Director, Forward-Deployed AI Transformation",
    "location": "Long Beach Office 3800",
    "url": "https://scanhealthplan.wd108.myworkdayjobs.com/en-US/scancareers/job/Long-Beach-Office-3800/Director--Forward-Deployed-AI-Transformation_JR3220",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "AI",
    "source": "workday",
    "sector": "Aging Services",
@@ -6189,7 +6183,7 @@
    "title": "Data Scientist \u2013 CAHPS Analytic",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Data-Scientist_R2480",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Healthcare",
@@ -6202,7 +6196,7 @@
    "title": "Data Scientist - HOS Analytics",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Data-Scientist---HOS-Analytics_R2481-1",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Healthcare",
@@ -6215,7 +6209,7 @@
    "title": "Senior Engineer & Data Architect, Financial Systems",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-Engineer---Data-Architect--Financial-Systems_R2234",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Healthcare",
@@ -6228,7 +6222,7 @@
    "title": "Sr Director, Provider Data Management & Credentialing",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Director--Provider-Data-Management---Credentialing_R2774",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Healthcare",
@@ -6241,7 +6235,7 @@
    "title": "Director, Analytics & Reporting",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Director--Analytics---Reporting_R2436",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Healthcare",
@@ -6254,7 +6248,7 @@
    "title": "Senior AI Automation Engineer",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Senior-AI-Automation-Engineer_R2191",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "AI",
    "source": "workday",
    "sector": "Healthcare",
@@ -6267,7 +6261,7 @@
    "title": "Sr. Analyst, Financial Systems: Oracle EPM and FP&A",
    "location": "Anywhere in the U.S.",
    "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/en-US/ahc_external/job/Anywhere-in-the-US/Sr-Analyst--Financial-Systems--Oracle-EPM-and-FP-A_R2235",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Healthcare",
@@ -6280,7 +6274,7 @@
    "title": "Community Technology Operations Analyst",
    "location": "McLean, VA - Community Support Office",
    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/en-US/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/Community-Technology-Operations-Analyst_JR128463-1",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Data",
    "source": "workday",
    "sector": "Aging Services",
@@ -6293,7 +6287,7 @@
    "title": "Senior DevOps and Application Engineer",
    "location": "McLean, VA - Community Support Office",
    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/en-US/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/Senior-DevOps-and-Application-Engineer_JR130349",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "Software",
    "source": "workday",
    "sector": "Aging Services",
@@ -6306,7 +6300,7 @@
    "title": "IT Desktop Support Specialist",
    "location": "McLean, VA - Community Support Office",
    "url": "https://sunriseseniorliving.wd12.myworkdayjobs.com/en-US/SUNRISE_EXT_CAREERS/job/McLean-VA---Community-Support-Office/IT-Desktop-Support-Specialist_JR127187",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "category": "IT",
    "source": "workday",
    "sector": "Aging Services",
